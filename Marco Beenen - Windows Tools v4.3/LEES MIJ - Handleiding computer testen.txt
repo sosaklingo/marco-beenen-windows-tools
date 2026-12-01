@@ -2,6 +2,7 @@ HANDLEIDING MARCO BEENEN - WINDOWS TOOLS
 ========================================
 
 Compleet test-, diagnose- en onderhoudspakket v4.3
+Handleiding bijgewerkt: 1 december 2026
 Gemaakt door Marco Beenen
 
 Map: Marco Beenen - Windows Tools
@@ -45,6 +46,7 @@ Wat is nieuw in versie 4.3
 - Een snelle schijfgezondheidscontrole en uitgebreid systeeminformatierapport
 - Veilige opschoning van oude persoonlijke tijdelijke bestanden
 - Windows Update: diagnose, tijdelijke pauze, lokaal beleid en gericht herstel
+- Editor voor lokaal groepsbeleid openen via onderhoudsmenu 2 > A
 - Een extra beveiligde formatter voor fysieke Disk 2, met meerdere controles
 - Het klassieke Windows-geluidsmenu direct openen op het tabblad Afspelen
 - Consistente makersinformatie in het pakket
@@ -1068,4 +1070,5 @@ Maker
 
 Deze Windows Tools, alle 50 BAT-bestanden, de drie RDP-diagnosebestanden en deze
 handleiding zijn gemaakt door Marco Beenen.
-Versie 4.3 - 17 oktober 2026
+Versie 4.3 - oorspronkelijke uitgave 17 oktober 2026
+Handleiding bijgewerkt op 1 december 2026

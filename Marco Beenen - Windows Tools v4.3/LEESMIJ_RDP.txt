@@ -2,14 +2,15 @@ RDP WRAPPER DIAGNOSE VOOR WINDOWS 11 PRO
 ======================================
 
 Onderdeel van Marco Beenen - Windows Tools v4.3
+Handleiding bijgewerkt: 1 december 2026
 
 Inhoud:
   START_RDP_CONTROLE.cmd        - dubbelklik om de controle te starten
   RDP_Diagnose_Windows11.ps1   - de PowerShell-controle zelf
 
 1. Pak de ZIP eerst volledig uit in een eigen map.
-2. Kies in START - Windows Tools.bat voor Diagnose en tests en daarna
-   RDP Wrapper-diagnose, of dubbelklik op START_RDP_CONTROLE.cmd.
+2. Kies in START - Windows Tools.bat voor 1 (Diagnose en tests) en daarna
+   D (RDP Wrapper-diagnose), of dubbelklik op START_RDP_CONTROLE.cmd.
 3. Wacht tot de controle klaar is. Het venster blijft open.
 4. In Bureaublad\Computerdiagnose rapporten verschijnt
    RDP_Rapport_<computernaam>_<datum>.txt.
@@ -33,3 +34,16 @@ BELANGRIJK
   heb je doorgaans een geschikte Server/RDS- of virtuele desktopoplossing nodig.
 - Zet RDP-poort 3389 niet rechtstreeks open naar het internet. Gebruik
   liever een beveiligd VPN of een andere beheerde veilige toegangsmethode.
+
+
+ENGLISH - QUICK GUIDE
+1. Extract the entire ZIP into a folder.
+2. Start START - Windows Tools.bat, choose 1 (Diagnostics and tests),
+   then D (RDP Wrapper diagnosis), or run START_RDP_CONTROLE.cmd directly.
+3. Wait until the read-only check finishes. Find the report in the Desktop
+   Computerdiagnose rapporten folder. Remove private data before sharing.
+4. Optionally drag a custom RDP Wrapper folder onto START_RDP_CONTROLE.cmd.
+The script does not install, start, stop, download or change anything.
+An exact INI match does not prove concurrent sessions work. Windows 11 Pro
+is not an officially supported multi-user RDP host. Never expose port 3389
+directly to the internet; use a secure VPN or managed access instead.

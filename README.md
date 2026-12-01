@@ -110,7 +110,7 @@ Kies hoofdmenu **2 > A** om de Editor voor lokaal groepsbeleid te openen. Navige
 
 Choose menu **2 > A** to open Local Group Policy Editor. Navigate to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage end user experience > Configure Automatic Updates. Choose **Not Configured** to remove your own local policy, apply, run `gpupdate /force` as administrator and restart. Never change managed devices.
 
-**De bijgewerkte volledige instructies staan in hoofdstuk 28 van de TXT-handleiding, in Nederlands en Engels.** De bestaande PDF is de oorspronkelijke v4.3-handleiding; voor Windows Update vervangt hoofdstuk 28 van de TXT de oude PDF-instructies.
+**De volledige instructies staan in hoofdstuk 28 van zowel de TXT- als PDF-handleiding, in Nederlands en Engels.** Beide handleidingen zijn bijgewerkt op 1 december 2026.
 
 ## RDP Wrapper-diagnose
 
@@ -239,4 +239,4 @@ Marco Beenen - Windows Tools v4.3/
 
 **Marco Beenen**
 
-Versie 4.3 — 17 oktober 2026
+Versie 4.3 — oorspronkelijke uitgave 17 oktober 2026. Handleidingen bijgewerkt op 1 december 2026.
