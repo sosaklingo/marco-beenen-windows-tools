@@ -61,7 +61,7 @@ Sommige onderdelen vragen om administratorrechten. Bevestig dit alleen wanneer u
 
 ### Onderhoud en beveiliging
 
-- Apps bijwerken via Windows Package Manager (`winget`)
+- Apps bijwerken via WinGet met foutcodeherkenning, diagnose en rapportage
 - Windows controleren en repareren met DISM en SFC
 - Snelle of volledige Microsoft Defender-scan
 - Windows-herstelpunt maken
@@ -187,10 +187,10 @@ Versie v4.3 bevat:
 
 - 50 BAT-bestanden;
 - één CMD-startbestand voor de RDP-diagnose;
-- twee PowerShell-scripts voor RDP-diagnose en Windows Update;
+- drie PowerShell-scripts voor RDP-diagnose, Windows Update en app-updates;
 - twee TXT-handleidingen;
 - één PDF-handleiding;
-- in totaal 56 bestanden in de pakketmap.
+- in totaal 57 bestanden in de pakketmap.
 
 De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 
@@ -198,7 +198,7 @@ De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 - menuverwijzingen;
 - dubbele of niet-aangesloten tools;
 - versieaanduiding;
-- PowerShell-syntaxis van de RDP-diagnose en Windows Update;
+- PowerShell-syntaxis van RDP-diagnose, Windows Update en app-updates;
 - benodigde Windows-onderdelen.
 
 ## Problemen oplossen
@@ -210,6 +210,10 @@ Pak eerst de volledige ZIP uit. Controleer daarna of `START - Windows Tools.bat`
 ### Een functie meldt dat administratorrechten nodig zijn
 
 Start alleen opnieuw als administrator wanneer u de functie bewust hebt gekozen. Annuleer de Windows-beveiligingsvraag als u niet zeker bent.
+
+### WinGet: geen toepasselijke update (0x8A15002B)
+
+Kies menu **2 > 1**. Foutcode `-1978335189` wordt als overgeslagen gemeld, niet als geslaagd. Voor Thunderbird: Help > Over Thunderbird; behoud taal en ESR-kanaal. Geen geforceerde installatie. Het rapport bevat WinGet-uitvoer, codes en de samenvatting (per geselecteerd pakket of per bronronde bij bulk). Zie hoofdstuk 21 van de TXT- en PDF-handleiding voor Nederlands en Engels. Met `apps_automatisch_updaten.bat /SELFTEST` test u de foutcodeherkenning zonder apps te wijzigen.
 
 ### Winget ontbreekt
 

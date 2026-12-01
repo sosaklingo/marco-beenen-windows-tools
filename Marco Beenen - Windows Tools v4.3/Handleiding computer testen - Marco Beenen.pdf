@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R] /Count 18 >>
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R] /Count 19 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
@@ -18,13 +18,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 5737 >>
+<< /Length 5848 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
 1 1 1 rg BT /F2 9 Tf 1 0 0 1 50 796 Tm (MARCO BEENEN  |  WINDOWS TOOLS v4.3) Tj ET
 0.11 0.29 0.45 rg BT /F2 19 Tf 1 0 0 1 42 759 Tm (HANDLEIDING MARCO BEENEN - WINDOWS TOOLS) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 724 Tm (Compleet test-, diagnose- en onderhoudspakket v4.3) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 710 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 710 Tm (Handleiding bijgewerkt: 1 december 2026 \(app-updater verbeterd\)) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 696 Tm (Gemaakt door Marco Beenen) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 676 Tm (Map: Marco Beenen - Windows Tools) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 662 Tm (Rapporten: Bureaublad\\Computerdiagnose rapporten) Tj ET
@@ -56,21 +56,22 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 271 Tm (- Een laptopaccu- en energiecontrole met capaciteitsberekening) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 257 Tm (- Een volledige Windows-geheugentest die u bewust zelf kunt starten) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 243 Tm (- Een interactieve checklist voor beeldscherm, geluid, camera, toetsen en poorten) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 229 Tm (- Een app-updater via Windows Package Manager \(winget\)) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 215 Tm (- Windows-reparatie met DISM en SFC) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 201 Tm (- Een losse snelle of volledige Microsoft Defender-scan) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 187 Tm (- Een hulpmiddel om bewust een Windows-herstelpunt te maken) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 173 Tm (- Een snelle schijfgezondheidscontrole en uitgebreid systeeminformatierapport) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 159 Tm (- Veilige opschoning van oude persoonlijke tijdelijke bestanden) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 145 Tm (- Windows Update: diagnose, tijdelijke pauze, lokaal beleid en gericht herstel) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 131 Tm (- Editor voor lokaal groepsbeleid openen via onderhoudsmenu 2 > A) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 117 Tm (- Een extra beveiligde formatter voor fysieke Disk 2, met meerdere controles) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 103 Tm (- Het klassieke Windows-geluidsmenu direct openen op het tabblad Afspelen) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 89 Tm (- Consistente makersinformatie in het pakket) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 75 Tm (- Gericht vervolgadvies na de volledige computerdiagnose) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 229 Tm (- Een app-updater via WinGet met foutcodeherkenning, rapportage en alternatief) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 215 Tm (advies) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 201 Tm (- Windows-reparatie met DISM en SFC) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 187 Tm (- Een losse snelle of volledige Microsoft Defender-scan) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 173 Tm (- Een hulpmiddel om bewust een Windows-herstelpunt te maken) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 159 Tm (- Een snelle schijfgezondheidscontrole en uitgebreid systeeminformatierapport) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 145 Tm (- Veilige opschoning van oude persoonlijke tijdelijke bestanden) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 131 Tm (- Windows Update: diagnose, tijdelijke pauze, lokaal beleid en gericht herstel) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 117 Tm (- Editor voor lokaal groepsbeleid openen via onderhoudsmenu 2 > A) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 103 Tm (- Een extra beveiligde formatter voor fysieke Disk 2, met meerdere controles) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 89 Tm (- Het klassieke Windows-geluidsmenu direct openen op het tabblad Afspelen) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 75 Tm (- Consistente makersinformatie in het pakket) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 61 Tm (- Gericht vervolgadvies na de volledige computerdiagnose) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (1 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (1 / 19) Tj ET
 endstream
 endobj
 8 0 obj
@@ -124,7 +125,7 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 79 Tm (Volledige Computerdiagnose - Marco Beenen.bat) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (2 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (2 / 19) Tj ET
 endstream
 endobj
 10 0 obj
@@ -180,7 +181,7 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 75 Tm (- Bestandssysteem van de Windows-schijf met CHKDSK /scan) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (3 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (3 / 19) Tj ET
 endstream
 endobj
 12 0 obj
@@ -230,7 +231,7 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 108 Tm (terugkerende foutredenen. Vergelijk wifi eventueel met een netwerkkabel.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (4 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (4 / 19) Tj ET
 endstream
 endobj
 14 0 obj
@@ -283,7 +284,7 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 60 Tm (- Stop rond 95 graden Celsius of hoger) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (5 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (5 / 19) Tj ET
 endstream
 endobj
 16 0 obj
@@ -332,7 +333,7 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 137 Tm (netwerk gebruikt. Laat Broncontrole open terwijl u het probleem nabootst.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (6 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (6 / 19) Tj ET
 endstream
 endobj
 18 0 obj
@@ -379,14 +380,14 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 123 Tm (op datum om de nieuwste test te vinden.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (7 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (7 / 19) Tj ET
 endstream
 endobj
 20 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
 endobj
 21 0 obj
-<< /Length 4262 >>
+<< /Length 5391 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
 1 1 1 rg BT /F2 9 Tf 1 0 0 1 50 796 Tm (MARCO BEENEN  |  WINDOWS TOOLS v4.3) Tj ET
@@ -404,40 +405,103 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 566 Tm (annuleer_uitschakelen.bat) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 546 Tm (Annuleert de geplande afsluiting zolang de ingestelde tijd nog niet voorbij is.) Tj ET
 0.11 0.29 0.45 rg BT /F2 13 Tf 1 0 0 1 42 526 Tm (21. Apps automatisch updaten) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 497 Tm (Bestand:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 497 Tm (Bestanden:) Tj ET
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 483 Tm (apps_automatisch_updaten.bat) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 463 Tm (Controleert met Windows Package Manager \(winget\) welke ge\357nstalleerde apps een) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 449 Tm (update hebben en kan daarna alle beschikbare app-updates installeren.) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 429 Tm (Sluit programma's en bewaar open documenten voordat u deze tool start. Sommige) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 415 Tm (updates kunnen administratorrechten vragen. Niet elke app ondersteunt winget;) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 401 Tm (programma's met een eigen updater moeten soms nog handmatig worden bijgewerkt.) Tj ET
-0.11 0.29 0.45 rg BT /F2 13 Tf 1 0 0 1 42 381 Tm (22. Windows repareren) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 352 Tm (Bestand:) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 338 Tm (windows_repareren.bat) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 318 Tm (Voert DISM /RestoreHealth en daarna SFC /scannow uit. Hiermee kan Windows de) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 304 Tm (componentopslag en beschadigde systeembestanden controleren en waar mogelijk) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 290 Tm (repareren. De controle kan 15 tot 60 minuten duren en vraagt administratorrechten.) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 276 Tm (Onderbreek de computer niet tijdens de reparatie.) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 256 Tm (Gemaakt rapport:) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 236 Tm (Windows_reparatie_DATUM_TIJD.txt) Tj ET
-0.11 0.29 0.45 rg BT /F2 13 Tf 1 0 0 1 42 216 Tm (23. Microsoft Defender-scan) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 187 Tm (Bestand:) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 173 Tm (windows_defender_scan.bat) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 153 Tm (Laat u kiezen tussen een snelle en een volledige Microsoft Defender-scan. Eerst) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 139 Tm (worden de virusdefinities bijgewerkt. Een volledige scan kan meerdere uren duren.) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 125 Tm (Bij gebruik van andere antivirussoftware kan deze functie niet beschikbaar zijn.) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 105 Tm (Gemaakt rapport:) Tj ET
-0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 85 Tm (Defender_scan_DATUM_TIJD.txt) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 469 Tm (Apps_Update_Beheer.ps1) Tj ET
+0.11 0.29 0.45 rg BT /F2 11 Tf 1 0 0 1 42 449 Tm (NEDERLANDS) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 435 Tm (1. Start het hoofdmenu en kies 2 > 1 \(Apps automatisch updaten\).) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 421 Tm (2. Sluit programma's en bewaar documenten. WinGet toont beschikbare updates.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 407 Tm (3. K: kies een exacte pakket-ID; A: alle normale updates; L: lijst; N: stop.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 393 Tm (   Bevestig installatie en pakketvoorwaarden. UAC of een eigen installer-) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 379 Tm (   venster kan verschijnen. Onbekende versies worden niet geforceerd.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 365 Tm (4. De tool toont Geslaagd, Overgeslagen of Mislukt per gekozen pakket.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 351 Tm (   Bij A betreft de samenvatting de twee bronrondes \(winget en msstore\),) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 337 Tm (   niet aantallen per app; de ruwe uitvoer per app staat in het rapport.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 323 Tm (5. Bij een bronfout probeert de lijst of exacte update de winget-bron.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 309 Tm (   De normale bulk-rondes blijven apart. Andere fouten worden niet geforceerd.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 295 Tm (6. Thunderbird-fout -1978335189 \(0x8A15002B\): geen toepasselijke upgrade.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 281 Tm (   De tool slaat het pakket over, geeft diagnosegegevens en adviseert) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 267 Tm (   Help > Over Thunderbird. Laat Thunderbird zelf zoeken en behoud taal,) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 253 Tm (   architectuur en ESR-kanaal. De oorzaak kan per computer verschillen.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 239 Tm (7. Bij Firefox/Chrome/Edge: open het eigen Help/Over-menu. Battle.net en) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 225 Tm (   Discord kunnen hun eigen updater gebruiken. Geen geforceerde installatie,) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 211 Tm (   geen omzeiling van hashes, geen automatische verwijdering van apps.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 197 Tm (8. Rapport: Bureaublad\\Computerdiagnose rapporten\\Apps_Update_*.txt.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 183 Tm (   De uitgebreide WinGet-logmap staat bij winget --info in het rapport.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 169 Tm (   Controleer het rapport op persoonlijke gegevens voordat u het deelt.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 155 Tm (9. Bij ontbrekend of kapot WinGet: herstel/update App Installer via de Store.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 141 Tm (   Bij beheerbeleid: neem contact op met IT; omzeil het beleid niet.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 121 Tm (Foutcodes \(decimaal\):) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 107 Tm (-1978335189: geen toepasselijke update \(overgeslagen\).) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 93 Tm (-1978335188: bulk-rondes bevatten fouten \(mislukt; lees uitvoer\).) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 79 Tm (-1978335173: interne REST-bronfout.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 65 Tm (-1978335212: geen pakket gevonden.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (8 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (8 / 19) Tj ET
 endstream
 endobj
 22 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 4637 >>
+<< /Length 5197 >>
+stream
+0.11 0.20 0.31 rg 42 790 511 18 re f
+1 1 1 rg BT /F2 9 Tf 1 0 0 1 50 796 Tm (MARCO BEENEN  |  WINDOWS TOOLS v4.3) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 759 Tm (-1978335215: hashcontrole mislukt; nooit forceren.) Tj ET
+0.11 0.29 0.45 rg BT /F2 11 Tf 1 0 0 1 42 739 Tm (ENGLISH) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 725 Tm (1. Start the main menu, choose 2 > 1 \(Update apps\). Save work and close apps.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 711 Tm (2. K selects an exact package ID; A updates normal packages; L lists updates;) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 697 Tm (   N exits. Confirm the installation and package agreements. Unknown versions) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 683 Tm (   are not forced. UAC or installer windows may appear.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 669 Tm (3. The summary distinguishes success, skipped and failed selected packages.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 655 Tm (   Bulk mode reports the two source rounds; per-app output is in the report.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 641 Tm (4. Error 0x8A15002B \(-1978335189\) means no applicable update. For Thunderbird,) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 627 Tm (   open Help > About Thunderbird and use its updater; keep language and ESR) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 613 Tm (   channel. The script does not force an incompatible installer.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 599 Tm (5. Other apps may have built-in updaters. No hash bypass, forced reinstall,) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 585 Tm (   or automatic removal. Respect managed-device policy and package pins.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 571 Tm (6. Reports: Desktop\\Computerdiagnose rapporten\\Apps_Update_*.txt. The native) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 557 Tm (   WinGet log location is in the winget --info output. Review private data.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 543 Tm (7. If WinGet is unavailable, update or repair App Installer.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 523 Tm (Technisch / Technical:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 509 Tm (apps_automatisch_updaten.bat /PACKAGE pakket-ID) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 495 Tm (Selects one package without menu prompts; installer/UAC may still appear.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 481 Tm (Gebruik alleen bewust: pakketvoorwaarden worden geaccepteerd.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 467 Tm (apps_automatisch_updaten.bat /SELFTEST) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 453 Tm (Tests error classification without installing or updating apps.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 439 Tm (Exit codes: 0 = success or no action; 1 = failure; 2 = invalid package ID;) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 425 Tm (3 = skipped update\(s\) without failure. Bulk results are source-level.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 405 Tm (Microsoft: https://learn.microsoft.com/windows/package-manager/winget/upgrade) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 391 Tm (Mozilla: https://support.mozilla.org/nl/kb/thunderbird-bijwerken) Tj ET
+0.11 0.29 0.45 rg BT /F2 13 Tf 1 0 0 1 42 371 Tm (22. Windows repareren) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 342 Tm (Bestand:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 328 Tm (windows_repareren.bat) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 308 Tm (Voert DISM /RestoreHealth en daarna SFC /scannow uit. Hiermee kan Windows de) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 294 Tm (componentopslag en beschadigde systeembestanden controleren en waar mogelijk) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 280 Tm (repareren. De controle kan 15 tot 60 minuten duren en vraagt administratorrechten.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 266 Tm (Onderbreek de computer niet tijdens de reparatie.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 246 Tm (Gemaakt rapport:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 226 Tm (Windows_reparatie_DATUM_TIJD.txt) Tj ET
+0.11 0.29 0.45 rg BT /F2 13 Tf 1 0 0 1 42 206 Tm (23. Microsoft Defender-scan) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 177 Tm (Bestand:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 163 Tm (windows_defender_scan.bat) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 143 Tm (Laat u kiezen tussen een snelle en een volledige Microsoft Defender-scan. Eerst) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 129 Tm (worden de virusdefinities bijgewerkt. Een volledige scan kan meerdere uren duren.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 115 Tm (Bij gebruik van andere antivirussoftware kan deze functie niet beschikbaar zijn.) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 95 Tm (Gemaakt rapport:) Tj ET
+0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 75 Tm (Defender_scan_DATUM_TIJD.txt) Tj ET
+0.78 0.82 0.86 RG 42 43 m 553 43 l S
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (9 / 19) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 4638 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
 1 1 1 rg BT /F2 9 Tf 1 0 0 1 50 796 Tm (MARCO BEENEN  |  WINDOWS TOOLS v4.3) Tj ET
@@ -483,13 +547,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 72 Tm (Gemaakt rapport:) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (9 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (10 / 19) Tj ET
 endstream
 endobj
-24 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 25 0 R >>
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 27 0 R >>
 endobj
-25 0 obj
+27 0 obj
 << /Length 5771 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -542,13 +606,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 69 Tm (  Windows Home heeft gpedit.msc doorgaans niet.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (10 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (11 / 19) Tj ET
 endstream
 endobj
-26 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 27 0 R >>
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 29 0 R >>
 endobj
-27 0 obj
+29 0 obj
 << /Length 6263 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -603,13 +667,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 69 Tm (   may still work. Security updates may be missed; restore promptly.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (11 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (12 / 19) Tj ET
 endstream
 endobj
-28 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 29 0 R >>
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 31 0 R >>
 endobj
-29 0 obj
+31 0 obj
 << /Length 5850 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -661,13 +725,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 111 Tm (ates-in-windows) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (12 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (13 / 19) Tj ET
 endstream
 endobj
-30 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 31 0 R >>
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 33 0 R >>
 endobj
-31 0 obj
+33 0 obj
 << /Length 5469 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -717,13 +781,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 72 Tm (administratorrechten om alle beveiligingsinformatie te kunnen lezen, maar schakelt) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (13 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (14 / 19) Tj ET
 endstream
 endobj
-32 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 33 0 R >>
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 35 0 R >>
 endobj
-33 0 obj
+35 0 obj
 << /Length 4671 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -770,13 +834,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 72 Tm (WinDbg of hulp van een deskundige nodig.) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (14 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (15 / 19) Tj ET
 endstream
 endobj
-34 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 35 0 R >>
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 37 0 R >>
 endobj
-35 0 obj
+37 0 obj
 << /Length 4002 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -820,13 +884,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 72 Tm (Opent Taakbeheer rechtstreeks. Hiermee kunt u actieve processen, prestaties,) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (15 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (16 / 19) Tj ET
 endstream
 endobj
-36 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 37 0 R >>
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 39 0 R >>
 endobj
-37 0 obj
+39 0 obj
 << /Length 4677 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -874,13 +938,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 61 Tm (3. Vergelijk indien mogelijk met een netwerkkabel) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (16 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (17 / 19) Tj ET
 endstream
 endobj
-38 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 39 0 R >>
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 41 0 R >>
 endobj
-39 0 obj
+41 0 obj
 << /Length 4879 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -930,13 +994,13 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 63 Tm (- RDP Wrapper is geen officieel ondersteunde meergebruikersoplossing voor Windows) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (17 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (18 / 19) Tj ET
 endstream
 endobj
-40 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 41 0 R >>
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 43 0 R >>
 endobj
-41 0 obj
+43 0 obj
 << /Length 2305 >>
 stream
 0.11 0.20 0.31 rg 42 790 511 18 re f
@@ -962,59 +1026,61 @@ stream
 0.13 0.16 0.20 rg BT /F1 10 Tf 1 0 0 1 42 459 Tm (Handleiding bijgewerkt op 1 december 2026) Tj ET
 0.78 0.82 0.86 RG 42 43 m 553 43 l S
 0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 42 29 Tm (Handleiding bijgewerkt: 1 december 2026) Tj ET
-0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (18 / 18) Tj ET
+0.13 0.16 0.20 rg BT /F3 9 Tf 1 0 0 1 481 29 Tm (19 / 19) Tj ET
 endstream
 endobj
-42 0 obj
-<< /Title (Marco Beenen - Windows Tools v4.3) /Author (Marco Beenen) /Subject (Handleiding - bijgewerkt 1 december 2026) >>
+44 0 obj
+<< /Title (Marco Beenen - Windows Tools v4.3) /Author (Marco Beenen) /Subject (Handleiding - app-updater bijgewerkt) >>
 endobj
 xref
-0 43
+0 45
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000234 00000 n 
-0000000329 00000 n 
-0000000431 00000 n 
-0000000528 00000 n 
-0000000674 00000 n 
-0000006462 00000 n 
-0000006608 00000 n 
-0000011191 00000 n 
-0000011339 00000 n 
-0000016042 00000 n 
-0000016190 00000 n 
-0000020355 00000 n 
-0000020503 00000 n 
-0000024914 00000 n 
-0000025062 00000 n 
-0000028831 00000 n 
-0000028979 00000 n 
-0000032680 00000 n 
-0000032828 00000 n 
-0000037142 00000 n 
-0000037290 00000 n 
-0000041979 00000 n 
-0000042127 00000 n 
-0000047950 00000 n 
-0000048098 00000 n 
-0000054413 00000 n 
-0000054561 00000 n 
-0000060463 00000 n 
-0000060611 00000 n 
-0000066132 00000 n 
-0000066280 00000 n 
-0000071003 00000 n 
-0000071151 00000 n 
-0000075205 00000 n 
-0000075353 00000 n 
-0000080082 00000 n 
-0000080230 00000 n 
-0000085161 00000 n 
-0000085309 00000 n 
-0000087666 00000 n 
+0000000241 00000 n 
+0000000336 00000 n 
+0000000438 00000 n 
+0000000535 00000 n 
+0000000681 00000 n 
+0000006580 00000 n 
+0000006726 00000 n 
+0000011309 00000 n 
+0000011457 00000 n 
+0000016160 00000 n 
+0000016308 00000 n 
+0000020473 00000 n 
+0000020621 00000 n 
+0000025032 00000 n 
+0000025180 00000 n 
+0000028949 00000 n 
+0000029097 00000 n 
+0000032798 00000 n 
+0000032946 00000 n 
+0000038389 00000 n 
+0000038537 00000 n 
+0000043786 00000 n 
+0000043934 00000 n 
+0000048624 00000 n 
+0000048772 00000 n 
+0000054595 00000 n 
+0000054743 00000 n 
+0000061058 00000 n 
+0000061206 00000 n 
+0000067108 00000 n 
+0000067256 00000 n 
+0000072777 00000 n 
+0000072925 00000 n 
+0000077648 00000 n 
+0000077796 00000 n 
+0000081850 00000 n 
+0000081998 00000 n 
+0000086727 00000 n 
+0000086875 00000 n 
+0000091806 00000 n 
+0000091954 00000 n 
+0000094311 00000 n 
 trailer
-<< /Size 43 /Root 1 0 R /Info 42 0 R >>
+<< /Size 45 /Root 1 0 R /Info 44 0 R >>
 startxref
-87806
+94447
 %%EOF

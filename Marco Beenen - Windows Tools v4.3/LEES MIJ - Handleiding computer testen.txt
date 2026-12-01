@@ -2,7 +2,7 @@ HANDLEIDING MARCO BEENEN - WINDOWS TOOLS
 ========================================
 
 Compleet test-, diagnose- en onderhoudspakket v4.3
-Handleiding bijgewerkt: 1 december 2026
+Handleiding bijgewerkt: 1 december 2026 (app-updater verbeterd)
 Gemaakt door Marco Beenen
 
 Map: Marco Beenen - Windows Tools
@@ -39,7 +39,7 @@ Wat is nieuw in versie 4.3
 - Een laptopaccu- en energiecontrole met capaciteitsberekening
 - Een volledige Windows-geheugentest die u bewust zelf kunt starten
 - Een interactieve checklist voor beeldscherm, geluid, camera, toetsen en poorten
-- Een app-updater via Windows Package Manager (winget)
+- Een app-updater via WinGet met foutcodeherkenning, rapportage en alternatief advies
 - Windows-reparatie met DISM en SFC
 - Een losse snelle of volledige Microsoft Defender-scan
 - Een hulpmiddel om bewust een Windows-herstelpunt te maken
@@ -459,15 +459,68 @@ Annuleert de geplande afsluiting zolang de ingestelde tijd nog niet voorbij is.
 21. Apps automatisch updaten
 ----------------------------
 
-Bestand:
+Bestanden:
 apps_automatisch_updaten.bat
+Apps_Update_Beheer.ps1
 
-Controleert met Windows Package Manager (winget) welke geïnstalleerde apps een
-update hebben en kan daarna alle beschikbare app-updates installeren.
+NEDERLANDS
+1. Start het hoofdmenu en kies 2 > 1 (Apps automatisch updaten).
+2. Sluit programma's en bewaar documenten. WinGet toont beschikbare updates.
+3. K: kies een exacte pakket-ID; A: alle normale updates; L: lijst; N: stop.
+   Bevestig installatie en pakketvoorwaarden. UAC of een eigen installer-
+   venster kan verschijnen. Onbekende versies worden niet geforceerd.
+4. De tool toont Geslaagd, Overgeslagen of Mislukt per gekozen pakket.
+   Bij A betreft de samenvatting de twee bronrondes (winget en msstore),
+   niet aantallen per app; de ruwe uitvoer per app staat in het rapport.
+5. Bij een bronfout probeert de lijst of exacte update de winget-bron.
+   De normale bulk-rondes blijven apart. Andere fouten worden niet geforceerd.
+6. Thunderbird-fout -1978335189 (0x8A15002B): geen toepasselijke upgrade.
+   De tool slaat het pakket over, geeft diagnosegegevens en adviseert
+   Help > Over Thunderbird. Laat Thunderbird zelf zoeken en behoud taal,
+   architectuur en ESR-kanaal. De oorzaak kan per computer verschillen.
+7. Bij Firefox/Chrome/Edge: open het eigen Help/Over-menu. Battle.net en
+   Discord kunnen hun eigen updater gebruiken. Geen geforceerde installatie,
+   geen omzeiling van hashes, geen automatische verwijdering van apps.
+8. Rapport: Bureaublad\Computerdiagnose rapporten\Apps_Update_*.txt.
+   De uitgebreide WinGet-logmap staat bij winget --info in het rapport.
+   Controleer het rapport op persoonlijke gegevens voordat u het deelt.
+9. Bij ontbrekend of kapot WinGet: herstel/update App Installer via de Store.
+   Bij beheerbeleid: neem contact op met IT; omzeil het beleid niet.
 
-Sluit programma's en bewaar open documenten voordat u deze tool start. Sommige
-updates kunnen administratorrechten vragen. Niet elke app ondersteunt winget;
-programma's met een eigen updater moeten soms nog handmatig worden bijgewerkt.
+Foutcodes (decimaal):
+-1978335189: geen toepasselijke update (overgeslagen).
+-1978335188: bulk-rondes bevatten fouten (mislukt; lees uitvoer).
+-1978335173: interne REST-bronfout.
+-1978335212: geen pakket gevonden.
+-1978335215: hashcontrole mislukt; nooit forceren.
+
+ENGLISH
+1. Start the main menu, choose 2 > 1 (Update apps). Save work and close apps.
+2. K selects an exact package ID; A updates normal packages; L lists updates;
+   N exits. Confirm the installation and package agreements. Unknown versions
+   are not forced. UAC or installer windows may appear.
+3. The summary distinguishes success, skipped and failed selected packages.
+   Bulk mode reports the two source rounds; per-app output is in the report.
+4. Error 0x8A15002B (-1978335189) means no applicable update. For Thunderbird,
+   open Help > About Thunderbird and use its updater; keep language and ESR
+   channel. The script does not force an incompatible installer.
+5. Other apps may have built-in updaters. No hash bypass, forced reinstall,
+   or automatic removal. Respect managed-device policy and package pins.
+6. Reports: Desktop\Computerdiagnose rapporten\Apps_Update_*.txt. The native
+   WinGet log location is in the winget --info output. Review private data.
+7. If WinGet is unavailable, update or repair App Installer.
+
+Technisch / Technical:
+apps_automatisch_updaten.bat /PACKAGE pakket-ID
+Selects one package without menu prompts; installer/UAC may still appear.
+Gebruik alleen bewust: pakketvoorwaarden worden geaccepteerd.
+apps_automatisch_updaten.bat /SELFTEST
+Tests error classification without installing or updating apps.
+Exit codes: 0 = success or no action; 1 = failure; 2 = invalid package ID;
+3 = skipped update(s) without failure. Bulk results are source-level.
+
+Microsoft: https://learn.microsoft.com/windows/package-manager/winget/upgrade
+Mozilla: https://support.mozilla.org/nl/kb/thunderbird-bijwerken
 
 
 22. Windows repareren
