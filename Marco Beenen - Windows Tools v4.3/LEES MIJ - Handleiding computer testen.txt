@@ -44,7 +44,7 @@ Wat is nieuw in versie 4.3
 - Een hulpmiddel om bewust een Windows-herstelpunt te maken
 - Een snelle schijfgezondheidscontrole en uitgebreid systeeminformatierapport
 - Veilige opschoning van oude persoonlijke tijdelijke bestanden
-- Windows Update bewust in- of uitschakelen via het hoofdmenu
+- Windows Update: diagnose, tijdelijke pauze, lokaal beleid en gericht herstel
 - Een extra beveiligde formatter voor fysieke Disk 2, met meerdere controles
 - Het klassieke Windows-geluidsmenu direct openen op het tabblad Afspelen
 - Consistente makersinformatie in het pakket
@@ -582,25 +582,89 @@ worden overgeslagen. Daarna kunt u desgewenst Windows Opslaginstellingen openen.
 28. Windows Update in- of uitschakelen
 ---------------------------------------
 
-Bestand:
+Bestanden:
 Windows_Updates_AAN.bat
-
-Schakelt Windows Update weer in door het ingestelde NoAutoUpdate-beleid te
-verwijderen en de services Windows Update en Update Orchestrator weer te activeren.
-Start Windows daarna opnieuw op en controleer via Instellingen > Windows Update of
-updates weer beschikbaar zijn.
-
-Bestand:
 Windows_Updates_UIT.bat
+Windows_Update_Beheer.ps1
 
-Schakelt automatische Windows Update uit via lokaal beleid en de services Windows
-Update en Update Orchestrator. Vanuit het hoofdmenu wordt eerst extra bevestiging
-gevraagd. Start Windows opnieuw op om de wijziging volledig toe te passen.
+NEDERLANDS
+1. Pak de volledige ZIP uit. Start START - Windows Tools.bat.
+2. Kies 2 (Onderhoud en beveiliging), daarna 7 (UIT) of 6 (AAN).
+3. Accepteer de UAC-vraag alleen als u de broncode vertrouwt. De tool toont eerst
+   het lokale updatebeleid, PolicyManager-instellingen en de twee services.
+   Deze informatie alleen lezen verandert geen update-instellingen.
+4. UIT: kies 1 om Windows Update te openen en updates tijdelijk te onderbreken
+   (aanbevolen). Kies 2 alleen als automatische updates echt uit moeten.
+   Controleer Accounts > Toegang tot werk of school. Bevestig PRIVATE en OFF.
+   NoAutoUpdate=1 wordt ingesteld; wuauserv en UsoSvc blijven ongemoeid.
+   Dit beleid blijft actief tot herstel; handmatige updates kunnen beschikbaar
+   blijven. Beveiligingsupdates kunnen uitblijven. Laat dit niet langdurig aan.
+5. AAN: kies 1 om de Windows-pauze handmatig te hervatten. Kies 2 om het door
+   uzelf of de oude toolkit ingestelde NoAutoUpdate-beleid te verwijderen.
+   Bevestig PRIVATE en ON. Zijn wuauserv of UsoSvc door de oude toolkit
+   uitgeschakeld, typ dan ook REPAIR; anders blijft hun instelling intact.
+   De gebruikelijke startinstellingen worden alleen voor de uitgeschakelde
+   services hersteld: wuauserv handmatig, UsoSvc automatisch (vertraagd).
+   Bij een fout kan de wijziging gedeeltelijk zijn toegepast.
+6. Start Windows zelf opnieuw op. Open Instellingen > Windows Update,
+   hervat indien nodig updates en kies Naar updates zoeken.
 
-LET OP: zolang Windows Update is uitgeschakeld, worden belangrijke beveiligings-
-en kwaliteitsupdates niet automatisch gedownload of geïnstalleerd. Gebruik deze
-stand alleen tijdelijk en bewaar Windows_Updates_AAN.bat om updates later weer in
-te schakelen. Windows kan sommige service-instellingen bij onderhoud zelf herstellen.
+Melding 'Windows Update-instellingen worden beheerd door uw organisatie':
+- Dit kan ontstaan door lokaal beleid, ook op een privecomputer.
+- Controleer de weergegeven waarden. Handmatig alleen-lezen in PowerShell:
+  reg query "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /s
+  reg query "HKLM\SOFTWARE\Microsoft\PolicyManager\current\device\Update" /s
+- Gebruik AAN, keuze 2, voor het eigen NoAutoUpdate-beleid. De tool verwijdert
+  nooit de volledige beleidstak met andere instellingen.
+- Controleer op Windows Pro gpedit.msc > Computerconfiguratie >
+  Beheersjablonen > Windows-onderdelen > Windows Update. Zet uitsluitend eigen,
+  ongewenste regels op Niet geconfigureerd. Voer gpupdate /force uit en herstart.
+  Windows Home heeft gpedit.msc doorgaans niet.
+- Blijft de melding staan? Ander lokaal beleid of MDM kan actief zijn. Laat
+  dit gericht onderzoeken; verwijder niet blind PolicyManager of beleid.
+- Bij een verlopen updatepauze moeten beschikbare updates mogelijk eerst
+  worden geinstalleerd voordat opnieuw pauzeren mogelijk is.
+- De tool weigert vermoedelijk beheerde apparaten. Deze controle is niet
+  waterdicht: gebruik de wijzigingsopties nooit op een werk- of school-pc.
+
+Back-up: Bureaublad\Computerdiagnose rapporten\WindowsUpdate-backup-...
+Voor iedere wijziging worden bestaande lokale updatebeleidswaarden en de twee
+service-registersleutels geexporteerd. Bij een mislukte export stopt de tool.
+De .reg-bestanden zijn voor gecontroleerd, handmatig herstel; importeer niet
+blind volledige oude servicesleutels. De tool start niet automatisch opnieuw op.
+De PowerShell-startoptie Bypass geldt alleen voor dat proces; een afgedwongen
+groepsbeleid wordt niet omzeild. Lees de broncode vooraf.
+
+ENGLISH
+1. Extract the entire ZIP. Start START - Windows Tools.bat.
+2. Choose 2 (Maintenance and security), then 7 (OFF) or 6 (ON).
+3. Review the registry and service status shown before any changes.
+4. OFF: choose 1 for the recommended built-in Windows Update pause. For local
+   policy disabling automatic updates, choose 2 and confirm PRIVATE and OFF.
+   NoAutoUpdate=1 is set; update services remain unchanged. Manual updates
+   may still work. Security updates may be missed; restore promptly.
+5. ON: choose 1 to manually resume a Windows pause, or 2 to remove only
+   NoAutoUpdate previously set by you or the old toolkit. Confirm PRIVATE
+   and ON. If the old toolkit disabled services, type REPAIR to restore
+   disabled wuauserv (manual) and UsoSvc (delayed automatic). Otherwise the
+   service configuration is left unchanged. Errors may mean partial changes.
+6. Restart Windows manually, resume updates if needed and check for updates.
+
+For the organization-managed message: review the displayed policy keys.
+On Pro, use gpedit.msc > Computer Configuration > Administrative Templates >
+Windows Components > Windows Update; set only unwanted policies you own to
+Not Configured, then gpupdate /force and restart. Home usually lacks gpedit.
+Other policies or MDM may keep the message visible. Never delete all policy
+or PolicyManager keys. An expired pause may require installing updates first.
+The management check is best effort; never change a work or school device.
+Registry and service backups are saved before changes under the Desktop
+Computerdiagnose rapporten folder. Review them before any manual recovery.
+The script does not restart the PC. Process-only ExecutionPolicy Bypass does
+not override enforced Group Policy. Review the script before running.
+
+Microsoft:
+https://learn.microsoft.com/en-us/windows/deployment/update/waas-wu-settings
+https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/pause-updates-in-windows
 
 
 29. Fysieke Disk 2 formatteren

@@ -69,7 +69,7 @@ Sommige onderdelen vragen om administratorrechten. Bevestig dit alleen wanneer u
 - Herstelpuntenoverzicht als tekstbestand opslaan
 - Windows Back-up openen
 - Tijdelijke bestanden ouder dan zeven dagen veilig opruimen
-- Windows Update bewust in- of uitschakelen
+- Windows Update: diagnose, tijdelijk pauzeren, automatisch beleid in- of uitschakelen
 - TPM, Secure Boot en BitLocker-status controleren
 - Externe Windows-drivers exporteren als extra back-up
 
@@ -97,6 +97,14 @@ Bureaublad\Computerdiagnose rapporten
 ```
 
 Rapportnamen bevatten meestal datum en tijd, zodat verschillende metingen naast elkaar bewaard kunnen worden. Deel rapporten alleen nadat u hebt gecontroleerd of ze computernaam, gebruikersnaam, netwerkgegevens, hardwaregegevens of andere persoonlijke informatie bevatten.
+
+## Windows Update (NL / EN)
+
+Gebruik hoofdmenu 2, keuze 6 (AAN) of 7 (UIT). Beide tonen eerst de status. Keuze 1 opent Windows Update voor de aanbevolen tijdelijke pauze of hervatting; keuze 2 wijzigt uitsluitend het eigen lokale NoAutoUpdate-beleid, na controle en bevestiging. AAN kan ook de door de oude toolkit uitgeschakelde services herstellen. Back-ups worden eerst opgeslagen. Gebruik nooit op een werk- of schoolcomputer. Andere beleidsregels kunnen de organisatiemelding behouden.
+
+Use menu 2, then 6 (ON) or 7 (OFF). Option 1 opens Windows Update to pause or resume manually; option 2 changes only your own NoAutoUpdate policy, with confirmation and backups. ON offers optional legacy service recovery. Never change managed devices.
+
+**De bijgewerkte volledige instructies staan in hoofdstuk 28 van de TXT-handleiding, in Nederlands en Engels.** De bestaande PDF is de oorspronkelijke v4.3-handleiding; voor Windows Update vervangt hoofdstuk 28 van de TXT de oude PDF-instructies.
 
 ## RDP Wrapper-diagnose
 
@@ -173,10 +181,10 @@ Versie v4.3 bevat:
 
 - 49 BAT-bestanden;
 - één CMD-startbestand voor de RDP-diagnose;
-- één PowerShell-script voor de RDP-diagnose;
+- twee PowerShell-scripts voor RDP-diagnose en Windows Update;
 - twee TXT-handleidingen;
 - één PDF-handleiding;
-- in totaal 54 bestanden in de pakketmap.
+- in totaal 55 bestanden in de pakketmap.
 
 De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 
@@ -184,7 +192,7 @@ De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 - menuverwijzingen;
 - dubbele of niet-aangesloten tools;
 - versieaanduiding;
-- PowerShell-syntaxis van de RDP-diagnose;
+- PowerShell-syntaxis van de RDP-diagnose en Windows Update;
 - benodigde Windows-onderdelen.
 
 ## Problemen oplossen

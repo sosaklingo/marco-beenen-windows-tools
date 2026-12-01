@@ -47,7 +47,7 @@ else {
     Add ("Menuverwijzingen: {0}; BAT-bestanden: {1}; CMD-startbestanden: {2}" -f $targets.Count, ($tools.Count + 1), $cmdTools.Count)
 }
 
-foreach ($name in @('Handleiding computer testen - Marco Beenen.pdf','LEES MIJ - Handleiding computer testen.txt','LEESMIJ_RDP.txt','RDP_Diagnose_Windows11.ps1')) {
+foreach ($name in @('Handleiding computer testen - Marco Beenen.pdf','LEES MIJ - Handleiding computer testen.txt','LEESMIJ_RDP.txt','RDP_Diagnose_Windows11.ps1','Windows_Update_Beheer.ps1')) {
     if (-not (Test-Path -LiteralPath (Join-Path $root $name))) { Problem ("Bestand ontbreekt: {0}" -f $name) }
 }
 
@@ -61,6 +61,14 @@ if (Test-Path -LiteralPath $rdpScript) {
     } else {
         Attention 'Uitgebreide PowerShell-syntaxiscontrole overgeslagen door de beperkte Windows-taalmodus.'
     }
+}
+
+$wuScript = Join-Path $root 'Windows_Update_Beheer.ps1'
+if ((Test-Path -LiteralPath $wuScript) -and $ExecutionContext.SessionState.LanguageMode -eq 'FullLanguage') {
+    $wuTokens = $null
+    $wuErrors = $null
+    [Management.Automation.Language.Parser]::ParseFile($wuScript, [ref]$wuTokens, [ref]$wuErrors) | Out-Null
+    foreach ($wuError in @($wuErrors)) { Problem ("PowerShell-fout in Windows Update: {0}" -f $wuError.Message) }
 }
 
 Add ''
