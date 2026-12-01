@@ -7,7 +7,7 @@ Gemaakt door Marco Beenen
 Map: Marco Beenen - Windows Tools
 Rapporten: Bureaublad\Computerdiagnose rapporten
 
-Met deze 49 BAT-bestanden en de aanvullende RDP Wrapper-diagnose kunt u Windows,
+Met deze 50 BAT-bestanden en de aanvullende RDP Wrapper-diagnose kunt u Windows,
 hardware, opslag, netwerk, wifi, opstartprogramma's, accu, energiegebruik, drivers,
 Remote Desktop en foutmeldingen controleren.
 De meeste controles zijn alleen-lezen. Reparatie, updates, herstelpunten en
@@ -586,6 +586,7 @@ Bestanden:
 Windows_Updates_AAN.bat
 Windows_Updates_UIT.bat
 Windows_Update_Beheer.ps1
+open_windows_update_groepsbeleid.bat
 
 NEDERLANDS
 1. Pak de volledige ZIP uit. Start START - Windows Tools.bat.
@@ -627,6 +628,34 @@ Melding 'Windows Update-instellingen worden beheerd door uw organisatie':
 - De tool weigert vermoedelijk beheerde apparaten. Deze controle is niet
   waterdicht: gebruik de wijzigingsopties nooit op een werk- of school-pc.
 
+Lokaal groepsbeleid openen via het menu (Windows Pro/Enterprise/Education)
+-----------------------------------------------------------------------
+1. Start START - Windows Tools.bat, kies 2 (Onderhoud en beveiliging),
+   daarna A (Windows Update-groepsbeleid openen).
+2. De editor opent als apart venster. Navigeer zelf naar:
+   Computerconfiguratie > Beheersjablonen > Windows-onderdelen >
+   Windows Update > Eindgebruikerservaring beheren >
+   Automatische updates configureren.
+   Op oudere Windows-versies kan de indeling afwijken.
+3. Dubbelklik op Automatische updates configureren.
+   - Niet geconfigureerd: aanbevolen om het eigen lokale beleid op te heffen
+     en Windows de standaardinstellingen te laten gebruiken.
+   - Uitgeschakeld: automatische updates uit; handmatig zoeken blijft mogelijk.
+     Beveiligingsupdates kunnen uitblijven. Gebruik dit niet langdurig.
+   - Ingeschakeld: automatische updates volgens de gekozen optie. Dit is
+     nog steeds een beleidsregel en kan de organisatiemelding behouden.
+4. Klik op Toepassen en OK. Open CMD of PowerShell als administrator en voer
+   gpupdate /force uit. Controleer de uitvoer op fouten. Herstart Windows.
+5. Als het oude UIT-script de updateservices heeft uitgeschakeld, gebruik
+   menu 2 > 6 (AAN) en volg de hersteloptie REPAIR indien van toepassing.
+6. Open Instellingen > Windows Update; hervat een pauze en zoek naar updates.
+   Controleer bij een blijvende melding ook overige eigen beleidsregels.
+   Verwijder nooit zomaar alle beleidssleutels.
+LET OP: een lokaal groepsbeleid kan handmatige registerwijzigingen opnieuw
+overschrijven. Zet daarom eerst het eigen beleid op Niet geconfigureerd.
+Wijzig geen beleid op een werk- of schoolcomputer. De menuoptie opent alleen
+de editor en verandert niets; op Home ontbreekt gpedit.msc doorgaans.
+
 Back-up: Bureaublad\Computerdiagnose rapporten\WindowsUpdate-backup-...
 Voor iedere wijziging worden bestaande lokale updatebeleidswaarden en de twee
 service-registersleutels geexporteerd. Bij een mislukte export stopt de tool.
@@ -661,6 +690,31 @@ Registry and service backups are saved before changes under the Desktop
 Computerdiagnose rapporten folder. Review them before any manual recovery.
 The script does not restart the PC. Process-only ExecutionPolicy Bypass does
 not override enforced Group Policy. Review the script before running.
+
+Open Local Group Policy from the menu (Windows Pro/Enterprise/Education)
+-----------------------------------------------------------------------
+1. Start START - Windows Tools.bat, select 2 (Maintenance and security),
+   then A (Open Windows Update Group Policy).
+2. The editor opens separately. Navigate manually to:
+   Computer Configuration > Administrative Templates > Windows Components >
+   Windows Update > Manage end user experience > Configure Automatic Updates.
+   Older Windows versions may use a different folder layout.
+3. Double-click Configure Automatic Updates.
+   - Not Configured: recommended to remove your own local policy and return
+     to Windows defaults.
+   - Disabled: automatic updates off; manual checking may remain available.
+     Security updates may be missed. Do not leave this disabled long-term.
+   - Enabled: automatic updates according to the selected policy option.
+     An organization-managed message can still appear.
+4. Click Apply and OK. Run gpupdate /force in an administrator terminal,
+   check its output for errors, then restart Windows.
+5. If the legacy OFF script disabled the update services, use menu 2 > 6
+   (ON) and the REPAIR option if appropriate.
+6. Open Settings > Windows Update, resume any pause and check for updates.
+   If the message persists, review other local policies you own.
+Local Group Policy can reapply registry values. Set your own policy to Not
+Configured first. Never change a work or school device. The launcher only
+opens the editor; it does not change policy. Windows Home usually lacks it.
 
 Microsoft:
 https://learn.microsoft.com/en-us/windows/deployment/update/waas-wu-settings
@@ -1012,6 +1066,6 @@ Met deze informatie is een probleem veel gerichter te onderzoeken.
 Maker
 -----
 
-Deze Windows Tools, alle 49 BAT-bestanden, de drie RDP-diagnosebestanden en deze
+Deze Windows Tools, alle 50 BAT-bestanden, de drie RDP-diagnosebestanden en deze
 handleiding zijn gemaakt door Marco Beenen.
 Versie 4.3 - 17 oktober 2026

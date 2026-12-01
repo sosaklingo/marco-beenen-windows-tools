@@ -115,10 +115,15 @@ echo   [6] Windows Update inschakelen
 echo   [7] Windows Update uitschakelen
 echo   [8] TPM, Secure Boot en BitLocker controleren
 echo   [9] Back-up van externe drivers maken
+echo   [A] Windows Update-groepsbeleid openen
 echo   [0] Terug naar hoofdmenu
 echo.
-choice /c 1234567890 /n /m "Maak een keuze [1-9/0]: "
-if errorlevel 10 goto menu
+choice /c 123456789A0 /n /m "Maak een keuze [1-9/A/0]: "
+if errorlevel 11 goto menu
+if errorlevel 10 (
+    call "%~dp0open_windows_update_groepsbeleid.bat"
+    goto menu_maintenance
+)
 if errorlevel 9 (
     call "%~dp0drivers_backup_maken.bat"
     goto menu_maintenance

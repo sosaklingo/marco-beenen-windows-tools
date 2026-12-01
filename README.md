@@ -104,6 +104,12 @@ Gebruik hoofdmenu 2, keuze 6 (AAN) of 7 (UIT). Beide tonen eerst de status. Keuz
 
 Use menu 2, then 6 (ON) or 7 (OFF). Option 1 opens Windows Update to pause or resume manually; option 2 changes only your own NoAutoUpdate policy, with confirmation and backups. ON offers optional legacy service recovery. Never change managed devices.
 
+### Lokaal groepsbeleid / Local Group Policy
+
+Kies hoofdmenu **2 > A** om de Editor voor lokaal groepsbeleid te openen. Navigeer naar Computerconfiguratie > Beheersjablonen > Windows-onderdelen > Windows Update > Eindgebruikerservaring beheren > Automatische updates configureren. Kies **Niet geconfigureerd** om uw eigen lokale beleid op te heffen; klik Toepassen en OK, voer `gpupdate /force` uit als administrator en herstart. Uitgeschakeld betekent dat automatische updates uitstaan. Ingeschakeld gebruikt de gekozen beleidsoptie en kan de organisatiemelding behouden. De launcher wijzigt niets en opent de editor, niet automatisch de specifieke map. Op Windows Home is de editor doorgaans niet beschikbaar.
+
+Choose menu **2 > A** to open Local Group Policy Editor. Navigate to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage end user experience > Configure Automatic Updates. Choose **Not Configured** to remove your own local policy, apply, run `gpupdate /force` as administrator and restart. Never change managed devices.
+
 **De bijgewerkte volledige instructies staan in hoofdstuk 28 van de TXT-handleiding, in Nederlands en Engels.** De bestaande PDF is de oorspronkelijke v4.3-handleiding; voor Windows Update vervangt hoofdstuk 28 van de TXT de oude PDF-instructies.
 
 ## RDP Wrapper-diagnose
@@ -179,12 +185,12 @@ Er zijn geen aparte externe hulpprogramma's nodig voor het hoofdmenu. Voor langd
 
 Versie v4.3 bevat:
 
-- 49 BAT-bestanden;
+- 50 BAT-bestanden;
 - één CMD-startbestand voor de RDP-diagnose;
 - twee PowerShell-scripts voor RDP-diagnose en Windows Update;
 - twee TXT-handleidingen;
 - één PDF-handleiding;
-- in totaal 55 bestanden in de pakketmap.
+- in totaal 56 bestanden in de pakketmap.
 
 De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 

@@ -76,6 +76,7 @@ Add 'WINDOWS-ONDERDELEN'
 foreach ($command in @('powershell.exe','choice.exe','shutdown.exe','diskpart.exe','dism.exe','sfc.exe','chkdsk.exe','pnputil.exe','powercfg.exe','netsh.exe','perfmon.exe','eventvwr.exe','mmc.exe')) {
     if (Get-Command $command -ErrorAction SilentlyContinue) { Add ("GOED: {0}" -f $command) } else { Problem ("Windows-onderdeel niet gevonden: {0}" -f $command) }
 }
+if (-not (Test-Path -LiteralPath (Join-Path $env:SystemRoot 'System32\gpedit.msc'))) { Attention 'Editor voor lokaal groepsbeleid niet beschikbaar; normaal op Windows Home.' }
 if (-not (Get-Command winget.exe -ErrorAction SilentlyContinue)) { Attention 'Winget ontbreekt; alleen Apps automatisch updaten werkt dan niet.' }
 if (-not (Test-Path -LiteralPath (Join-Path $env:SystemRoot 'System32\secpol.msc'))) { Attention 'Lokaal beveiligingsbeleid is niet beschikbaar; dit is normaal bij Windows Home.' }
 
