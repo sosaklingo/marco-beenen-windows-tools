@@ -59,13 +59,13 @@ function Invoke-WinGet([string[]]$CommandArgs) {
     Say ('> winget ' + ($CommandArgs -join ' '))
     # Native stderr is not a terminating PowerShell error in Windows PS 5.1.
     $ErrorActionPreference = 'Continue'
-    $LASTEXITCODE = $null
+    $global:LASTEXITCODE = $null
     & $script:winget @CommandArgs 2>&1 | ForEach-Object {
         Write-Host ([string]$_)
         Add-Content -LiteralPath $script:report -Value ([string]$_) -Encoding UTF8 -ErrorAction Stop
     }
-    if ($null -eq $LASTEXITCODE) { throw 'WinGet kon niet worden gestart.' }
-    $code = [int]$LASTEXITCODE
+    if ($null -eq $global:LASTEXITCODE) { throw 'WinGet kon niet worden gestart.' }
+    $code = [int]$global:LASTEXITCODE
     Say ('WinGet-code: {0} (0x{1:X8})' -f $code,$code)
     return $code
 }
