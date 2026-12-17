@@ -6,9 +6,9 @@ De tools zijn samengebracht in één overzichtelijk menu. Het pakket bevat contr
 
 ## Download
 
-De nieuwste versie is **Windows Tools v4.3**.
+De nieuwste versie is **Windows Tools v4.5**.
 
-**[Windows Tools v4.3 als ZIP downloaden](https://raw.githubusercontent.com/sosaklingo/marco-beenen-windows-tools/main/Marco%20Beenen%20-%20Windows%20Tools%20v4.3.zip)**
+**[Windows Tools v4.5 als ZIP downloaden](https://raw.githubusercontent.com/sosaklingo/marco-beenen-windows-tools/main/Marco%20Beenen%20-%20Windows%20Tools%20v4.5.zip)**
 
 Download bij voorkeur het ZIP-bestand, pak het volledig uit en start daarna:
 
@@ -17,6 +17,13 @@ START - Windows Tools.bat
 ```
 
 Voer bestanden niet rechtstreeks vanuit de ZIP uit. Verschillende onderdelen gebruiken andere bestanden uit dezelfde pakketmap.
+
+## Wat is nieuw sinds v4.3?
+
+- **v4.5** breekt een actie af als een bevestiging wordt onderbroken of mislukt. Onder meer uitschakelen, Windows repareren en een Defender-scan vereisen een uitdrukkelijk Ja.
+- **v4.4** stopt het formatteren als de schijfcontrole mislukt of de Windows-schijf niet eenduidig kan worden vastgesteld. Ook de herstart als administrator bij het maken van een herstelpunt en de BitLocker-statuscontrole zijn gecorrigeerd.
+
+[Eerdere uitgave v4.3](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3.zip)
 
 ## Snel beginnen
 
@@ -61,7 +68,7 @@ Sommige onderdelen vragen om administratorrechten. Bevestig dit alleen wanneer u
 
 ### Onderhoud en beveiliging
 
-- Apps bijwerken via WinGet met foutcodeherkenning, diagnose en rapportage
+- Apps zoeken en bijwerken via WinGet, met foutcodes bij problemen
 - Windows controleren en repareren met DISM en SFC
 - Snelle of volledige Microsoft Defender-scan
 - Windows-herstelpunt maken
@@ -69,7 +76,7 @@ Sommige onderdelen vragen om administratorrechten. Bevestig dit alleen wanneer u
 - Herstelpuntenoverzicht als tekstbestand opslaan
 - Windows Back-up openen
 - Tijdelijke bestanden ouder dan zeven dagen veilig opruimen
-- Windows Update: diagnose, tijdelijk pauzeren, automatisch beleid in- of uitschakelen
+- Windows Update openen en automatische updates in- of uitschakelen
 - TPM, Secure Boot en BitLocker-status controleren
 - Externe Windows-drivers exporteren als extra back-up
 
@@ -98,19 +105,9 @@ Bureaublad\Computerdiagnose rapporten
 
 Rapportnamen bevatten meestal datum en tijd, zodat verschillende metingen naast elkaar bewaard kunnen worden. Deel rapporten alleen nadat u hebt gecontroleerd of ze computernaam, gebruikersnaam, netwerkgegevens, hardwaregegevens of andere persoonlijke informatie bevatten.
 
-## Windows Update (NL / EN)
+## Windows Update
 
-Gebruik hoofdmenu 2, keuze 6 (AAN) of 7 (UIT). Beide tonen eerst de status. Keuze 1 opent Windows Update voor de aanbevolen tijdelijke pauze of hervatting; keuze 2 wijzigt uitsluitend het eigen lokale NoAutoUpdate-beleid, na controle en bevestiging. AAN kan ook de door de oude toolkit uitgeschakelde services herstellen. Back-ups worden eerst opgeslagen. Gebruik nooit op een werk- of schoolcomputer. Andere beleidsregels kunnen de organisatiemelding behouden.
-
-Use menu 2, then 6 (ON) or 7 (OFF). Option 1 opens Windows Update to pause or resume manually; option 2 changes only your own NoAutoUpdate policy, with confirmation and backups. ON offers optional legacy service recovery. Never change managed devices.
-
-### Lokaal groepsbeleid / Local Group Policy
-
-Kies hoofdmenu **2 > A** om de Editor voor lokaal groepsbeleid te openen. Navigeer naar Computerconfiguratie > Beheersjablonen > Windows-onderdelen > Windows Update > Eindgebruikerservaring beheren > Automatische updates configureren. Kies **Niet geconfigureerd** om uw eigen lokale beleid op te heffen; klik Toepassen en OK, voer `gpupdate /force` uit als administrator en herstart. Uitgeschakeld betekent dat automatische updates uitstaan. Ingeschakeld gebruikt de gekozen beleidsoptie en kan de organisatiemelding behouden. De launcher wijzigt niets en opent de editor, niet automatisch de specifieke map. Op Windows Home is de editor doorgaans niet beschikbaar.
-
-Choose menu **2 > A** to open Local Group Policy Editor. Navigate to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage end user experience > Configure Automatic Updates. Choose **Not Configured** to remove your own local policy, apply, run `gpupdate /force` as administrator and restart. Never change managed devices.
-
-**De volledige instructies staan in hoofdstuk 28 van zowel de TXT- als PDF-handleiding, in Nederlands en Engels.** Beide handleidingen zijn bijgewerkt op 1 december 2026.
+Kies in het hoofdmenu **2 > 6** om Windows Update in te schakelen of **2 > 7** om automatische updates uit te schakelen. De scripts wijzigen het lokale Windows Update-beleid en de opstartinstellingen van de updateservices. Gebruik voor een tijdelijke pauze de instellingen van Windows Update via **3 > B**. Gebruik de scripts alleen op een eigen, onbeheerde computer. In hoofdstuk 28 van de TXT- en PDF-handleiding staat wat beide scripts aanpassen.
 
 ## RDP Wrapper-diagnose
 
@@ -177,20 +174,19 @@ Er zijn geen aparte externe hulpprogramma's nodig voor het hoofdmenu. Voor langd
 
 ## Handleidingen
 
-- [Volledige TXT-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3/LEES%20MIJ%20-%20Handleiding%20computer%20testen.txt)
-- [PDF-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3/Handleiding%20computer%20testen%20-%20Marco%20Beenen.pdf)
-- [RDP-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3/LEESMIJ_RDP.txt)
+- [Volledige TXT-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/LEES%20MIJ%20-%20Handleiding%20computer%20testen.txt)
+- [PDF-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/Handleiding%20computer%20testen%20-%20Marco%20Beenen.pdf)
+- [RDP-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/LEESMIJ_RDP.txt)
 
 ## Pakketcontrole
 
-Versie v4.3 bevat:
+Versie 4.5 bevat 54 bestanden in de pakketmap:
 
-- 50 BAT-bestanden;
-- één CMD-startbestand voor de RDP-diagnose;
-- drie PowerShell-scripts voor RDP-diagnose, Windows Update en app-updates;
-- twee TXT-handleidingen;
-- één PDF-handleiding;
-- in totaal 57 bestanden in de pakketmap.
+- 49 BAT-bestanden, inclusief het hoofdmenu
+- één CMD-startbestand voor de RDP-diagnose
+- één PowerShell-script voor de RDP-diagnose
+- twee TXT-handleidingen
+- één PDF-handleiding
 
 De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 
@@ -198,7 +194,7 @@ De ingebouwde `pakket_zelftest.bat` controleert onder andere:
 - menuverwijzingen;
 - dubbele of niet-aangesloten tools;
 - versieaanduiding;
-- PowerShell-syntaxis van RDP-diagnose, Windows Update en app-updates;
+- PowerShell-syntaxis van de RDP-diagnose;
 - benodigde Windows-onderdelen.
 
 ## Problemen oplossen
@@ -211,9 +207,9 @@ Pak eerst de volledige ZIP uit. Controleer daarna of `START - Windows Tools.bat`
 
 Start alleen opnieuw als administrator wanneer u de functie bewust hebt gekozen. Annuleer de Windows-beveiligingsvraag als u niet zeker bent.
 
-### WinGet: geen toepasselijke update (0x8A15002B)
+### WinGet meldt een fout of vindt geen toepasselijke update
 
-Kies menu **2 > 1**. Foutcode `-1978335189` wordt als overgeslagen gemeld, niet als geslaagd. Voor Thunderbird: Help > Over Thunderbird; behoud taal en ESR-kanaal. Geen geforceerde installatie. Het rapport bevat WinGet-uitvoer, codes en de samenvatting (per geselecteerd pakket of per bronronde bij bulk). Zie hoofdstuk 21 van de TXT- en PDF-handleiding voor Nederlands en Engels. Met `apps_automatisch_updaten.bat /SELFTEST` test u de foutcodeherkenning zonder apps te wijzigen.
+Kies **2 > 1** om in WinGet naar beschikbare updates te zoeken. Bij een mislukte update toont het script de foutcode. Sommige apps worden via hun eigen updater of via de Microsoft Store bijgewerkt. Zie hoofdstuk 21 van de TXT- en PDF-handleiding voor de bediening.
 
 ### Winget ontbreekt
 
@@ -231,8 +227,8 @@ Lees de broncode en handleiding voordat u doorgaat. Scripts uit internetdownload
 
 ```text
 README.md
-Marco Beenen - Windows Tools v4.3.zip
-Marco Beenen - Windows Tools v4.3/
+Marco Beenen - Windows Tools v4.5.zip
+Marco Beenen - Windows Tools v4.5/
     START - Windows Tools.bat
     LEES MIJ - Handleiding computer testen.txt
     Handleiding computer testen - Marco Beenen.pdf
@@ -243,4 +239,4 @@ Marco Beenen - Windows Tools v4.3/
 
 **Marco Beenen**
 
-Versie 4.3 — oorspronkelijke uitgave 17 oktober 2026. Handleidingen bijgewerkt op 1 december 2026.
+Versie 4.5 — 11 december 2026.
