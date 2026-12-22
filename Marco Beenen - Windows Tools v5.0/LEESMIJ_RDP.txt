@@ -1,0 +1,40 @@
+RDP WRAPPER-DIAGNOSE VOOR WINDOWS 11 PRO
+=======================================
+
+Onderdeel van Marco Beenen - Windows Tools v5.0
+
+Nederlands
+----------
+
+1. Pak de ZIP volledig uit. Kies in START - Windows Tools.bat voor
+   Nederlands, daarna 1 > D. U kunt ook START_RDP_CONTROLE.cmd openen.
+2. Wacht tot de controle klaar is. Het rapport staat in de map
+   Computerdiagnose rapporten op het bureaublad.
+3. Bewaar het rapport en verwijder privégegevens voordat u het deelt.
+4. Gebruikt u een afwijkende installatiemap voor RDP Wrapper? Sleep die
+   map naar START_RDP_CONTROLE.cmd om ook daar te zoeken.
+
+De diagnose leest de instellingen van Remote Desktop Services, het pad naar
+de service-DLL, de versie van termsrv.dll, Network Level Authentication, de
+ingestelde poort en de lokale luisterstatus. Als het script rdpwrap.ini vindt,
+controleert het of er een sectie voor de aanwezige termsrv.dll-versie bestaat.
+Een passende sectie bewijst niet dat gelijktijdige sessies werken.
+Het script installeert of wijzigt niets en start of stopt geen services.
+
+English
+-------
+
+1. Extract the entire ZIP. In START - Windows Tools.bat, choose English,
+   then 1 > D. You can also open START_RDP_CONTROLE.cmd directly.
+2. Wait for the check to finish. It saves a report in the
+   Computerdiagnose rapporten folder on the desktop.
+3. Keep the report and remove private information before sharing it.
+4. For a custom RDP Wrapper location, drag the folder onto
+   START_RDP_CONTROLE.cmd to include it in the check.
+
+The diagnostic reads the Remote Desktop Services configuration, service DLL
+path, termsrv.dll version, Network Level Authentication, configured port and
+local listening status. If it finds rdpwrap.ini, it checks for a section
+matching the installed termsrv.dll version. A match does not establish that
+simultaneous sessions work. The tool does not install or change anything or
+start or stop any service.

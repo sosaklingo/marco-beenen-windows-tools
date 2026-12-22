@@ -1,0 +1,586 @@
+MARCO BEENEN - WINDOWS TOOLS USER GUIDE
+======================================
+
+Version 5.0 | 22 December 2026 | Marco Beenen
+
+This package contains 50 BAT files, a read-only RDP Wrapper diagnostic and
+two original illustrated Fan Control guides. The launcher and its submenus
+are available in Dutch and English. Individual tools can display Dutch
+messages, prompts and reports. Windows dialogs use your Windows language.
+
+What's new in version 5.0
+-------------------------
+
+- Choose Nederlands (1) or English (2) when you open the launcher.
+- Press L in the main menu to change the language.
+- Reports and information > 2 opens the user guide in the selected language.
+- The Fan Control menu follows the selected language. Both original guides
+  include the case photographs and the Fan Control V289 screenshot.
+- Shutdown cancellation distinguishes success, no pending shutdown and a
+  Windows error. On error, save your work if a shutdown could still occur.
+
+Before you start
+----------------
+
+1. Extract the entire ZIP into one folder and keep all the files together.
+2. Open START - Windows Tools.bat and choose a language.
+3. Save your work. Plug in your laptop and close apps you do not need.
+4. Accept a Windows administrator prompt only for the tool you selected.
+5. Run one demanding test at a time. Back up important files before repairs
+   or changes to storage, update settings or system protection.
+
+Quick start
+-----------
+
+Choose 1 > 1 for the full computer diagnosis, then use a targeted check for
+anything it flags. Choose 4 > 1 for the shared reports folder. Most reports
+are saved to the desktop folder named Computerdiagnose rapporten. Some names,
+including date placeholders such as DATUM_TIJD, are in Dutch.
+
+Menu map
+--------
+
+- 1 Diagnosis and tests: hardware, storage, network, battery, startup,
+  temperatures, Windows performance, RDP Wrapper and Fan Control.
+- 2 Maintenance and security: app updates, repairs, Defender, restore points,
+  cleanup, Windows Update policy, security status and driver export.
+- 3 Windows tools and devices: shortcuts to built-in tools and settings.
+- 4 Reports and information: report folder, PDF guide, system information,
+  crash report and package self-test.
+- 5 Other tools and power: schedule or cancel a shutdown.
+- 6 Advanced: the DiskPart formatter for physical Disk 2. Read section 29.
+- L Change language. 0 goes back or exits, depending on the screen.
+
+Understanding Dutch result labels
+----------------------------------
+
+- GOED (OK): the check found no direct evidence of a fault.
+- AANDACHT (ATTENTION): review the result or run the suggested follow-up.
+- PROBLEEM (PROBLEM): the check could not finish or reported a fault.
+- INFO (INFORMATION): a fact such as no battery being present on a desktop.
+- OVERGESLAGEN (SKIPPED): the corresponding manual check was not performed.
+
+Some separate tools still ask for J/N. J is Dutch for yes and N means no.
+Cancel if a prompt is unclear. The English Advanced menu uses Y/N before
+opening the separate Dutch DiskPart safety check.
+
+1. Full automatic computer diagnosis
+-------------------------------------
+
+File: Volledige Computerdiagnose - Marco Beenen.bat
+Menu: 1 > 1
+
+This broad check gathers computer, Windows and BIOS details. It checks the
+CPU, runs a short 256 MB RAM check and reviews graphics, DirectX, storage
+health, free space, devices, drivers, audio, cameras and available sensors.
+It checks the Windows file system, component store and protected system
+files and reviews network connectivity, recent critical events, Defender
+and available updates. A Defender quick scan may run if available.
+Expect roughly 10 to 30 minutes. Review the recommendations in the summary.
+Opening Windows Memory Diagnostic at the end is a separate choice.
+
+Reports: Computer_test_DATUM_TIJD.txt and DirectX_rapport_DATUM_TIJD.txt.
+A laptop may also produce Accu_rapport_DATUM_TIJD.html.
+
+2. Quick hardware check
+-----------------------
+
+File: test_cpu_gpu_geheugen_schijf.bat
+Menu: 1 > 2
+
+Checks the CPU, 128 MB of RAM, the Windows drive and the GPU's device status.
+Use it for a quick follow-up. For suspected RAM faults, use section 4.
+
+Report: Snelle_hardwarecontrole_DATUM_TIJD.txt.
+
+3. Detailed disk check
+----------------------
+
+File: uitgebreide_schijfcontrole.bat
+Menu: 1 > 3
+
+Checks visible physical disks and volumes, including type, size, operating
+status, available SMART counters, temperature or wear if supported, free
+space and the Windows file system using CHKDSK /scan. Some USB drives and
+storage controllers cannot report SMART data to Windows.
+
+Report: Uitgebreide_schijfcontrole_DATUM_TIJD.txt.
+
+WARNING: Back up important files immediately if Windows reports an unhealthy
+disk, a predicted failure or repeated read or write errors.
+
+4. Full memory test
+-------------------
+
+File: volledige_geheugentest_openen.bat
+Menu: 1 > 5
+
+Opens Windows Memory Diagnostic. Save your work. Windows lets you choose
+whether to restart now or test at the next startup. MemTest86 is a separate
+option if you need a more extensive bootable test.
+
+5. Network stability test
+-------------------------
+
+File: netwerk_stabiliteitstest.bat
+Menu: 1 > 6
+
+Checks the network adapter, gateway, DNS and reachability. It sends a series
+of 40 pings per target to the gateway and known internet targets. A missed
+ping can also mean the destination blocks or deprioritizes ping traffic.
+Repeated packet loss or large latency spikes can help explain interruptions.
+Compare the same check over Ethernet if possible.
+
+Report: Netwerk_stabiliteitstest_DATUM_TIJD.txt.
+
+6. Wi-Fi report
+---------------
+
+File: wifi_rapport_maken.bat
+Menu: 1 > 7
+
+Summarizes the current Wi-Fi connection, driver, recent warnings and
+connection history. Open the HTML report and look for repeated disconnects
+and matching errors. The availability of past sessions depends on Windows.
+
+Reports: Wifi_samenvatting_DATUM_TIJD.txt and Wifi_rapport_DATUM_TIJD.html.
+
+7. Check startup programs
+-------------------------
+
+File: opstartprogrammas_controle.bat
+Menu: 1 > B
+
+Lists startup commands, logon tasks and the number of automatic services.
+A large number alone does not identify a fault. Review recognized apps
+before making any changes in Windows Startup apps.
+
+Report: Opstartprogrammas_DATUM_TIJD.txt.
+
+8. Laptop battery and power
+---------------------------
+
+File: laptop_accu_en_energiecontrole.bat
+Menu: 1 > 8
+
+Checks battery status, charge, supported sleep states and, when available,
+the ratio of full charge capacity to design capacity. Windows also measures
+energy use for 30 seconds. A low capacity ratio can explain shorter battery
+life. A desktop usually has no battery data.
+
+Reports: Laptop_accu_energie_DATUM_TIJD.txt, Accu_rapport_DATUM_TIJD.html
+and Energie_rapport_DATUM_TIJD.html, when available.
+
+9. Temperature and stress test guide
+------------------------------------
+
+File: temperatuur_en_stresstest_handleiding.bat
+Menu: 1 > 9
+
+Builds a PC-specific guide for monitoring and testing tools such as HWiNFO,
+HWMonitor, OCCT and MemTest86. It does not start a stress test. Follow the
+temperature limits for your hardware and stop on warnings, instability
+or unusual noise. Test one component at a time.
+
+Report: Temperatuur_en_stresstest_handleiding_DATUM_TIJD.txt.
+
+10. Manual hardware checklist
+------------------------------
+
+File: handmatige_hardware_checklist.bat
+Menu: 1 > A
+
+Test the display, speakers, microphone, camera, inputs, USB ports, Wi-Fi,
+Bluetooth and fan noise. For each item enter G (OK), P (problem) or O
+(skipped). Add a short note if you find a problem.
+
+Report: Handmatige_hardwarechecklist_DATUM_TIJD.txt.
+
+11. Reliability and unexpected restarts
+---------------------------------------
+
+File: open_betrouwbaarheidsgeschiedenis.bat
+Menu: 3 > 1
+
+Opens Reliability Monitor. Look for red crosses, unexpected shutdowns and
+the same fault on multiple days.
+
+12. Windows event logs
+----------------------
+
+File: open_logboeken.bat
+Menu: 3 > 2
+
+Opens Event Viewer. Compare Windows Logs > System and Application against
+the time of the issue. Record the source, event ID and message.
+
+13. Performance during use
+--------------------------
+
+File: open_resource_monitor.bat
+Menu: 3 > 3
+
+Opens Resource Monitor. Use it while the slowdown occurs to check which
+process is using CPU, memory, disk or network resources.
+
+14. Computer Management
+-----------------------
+
+File: open_computer_management.bat
+Menu: 3 > 4
+
+Opens Computer Management, including Device Manager, Disk Management,
+Event Viewer and Services.
+
+15. Windows Tools
+-----------------
+
+File: open_systeembeheer.bat
+Menu: 3 > 5
+
+Opens the Windows Tools collection of administration shortcuts.
+
+16. Local Security Policy
+-------------------------
+
+File: open_local_security_policy.bat
+Menu: 3 > 6
+
+Opens Local Security Policy on supported editions of Windows. The utility
+lets you inspect and change policies. Open it only when needed and review
+the effect of any setting before changing it.
+
+17. Command Prompt as administrator
+-----------------------------------
+
+File: open_command_prompt_admin.bat
+Menu: 3 > 7
+
+Opens an elevated Command Prompt. Review any command you plan to run in it.
+
+18. Create a recovery drive
+---------------------------
+
+File: open_recovery_drive.bat
+Menu: 3 > 8
+
+Opens the Windows Recovery Drive wizard to create bootable recovery media.
+
+WARNING: The wizard can erase the selected USB drive. Confirm the correct
+drive and copy important files elsewhere before using the wizard.
+
+19. Open the reports folder
+---------------------------
+
+File: open_rapportenmap.bat
+Menu: 4 > 1
+
+Creates and opens the Computerdiagnose rapporten folder on the desktop.
+Sort by date to find the newest report.
+
+20. Schedule or cancel a shutdown
+---------------------------------
+
+Files: uitschakelen_na_10_minuten.bat,
+uitschakelen_na_eigen_aantal_minuten.bat and annuleer_uitschakelen.bat
+Menu: 5 > 1, 2 or 3
+
+Choose ten minutes or enter a whole number of minutes. Save your work
+before confirming. The custom timer accepts 1 through 5,256,000 minutes.
+Use option 3 during the countdown to cancel. Read the result carefully.
+If Windows reports an error, a shutdown may still occur.
+
+21. Update apps
+---------------
+
+File: apps_automatisch_updaten.bat
+Menu: 2 > 1
+
+Uses Windows Package Manager (WinGet) to list available updates. Choose K
+to update a selected app by package ID, A to update eligible apps or N to
+cancel. Close the apps first. Certain apps update themselves and pinned
+apps or Store apps can require a separate update.
+
+22. Repair Windows
+------------------
+
+File: windows_repareren.bat
+Menu: 2 > 2
+
+After confirmation, runs DISM /RestoreHealth and SFC /scannow to check and
+repair Windows components and protected files. It requires administrator
+rights and may take 15 to 60 minutes. Save your work before starting.
+
+Report: Windows_reparatie_DATUM_TIJD.txt.
+
+23. Microsoft Defender scan
+---------------------------
+
+File: windows_defender_scan.bat
+Menu: 2 > 3
+
+Choose 1 for a quick scan, 2 for a full scan or 0 to cancel. Confirm before
+the scan starts. The tool updates Defender definitions first. A full scan
+may take hours. Defender may be unavailable with some other antivirus apps.
+
+Report: Defender_scan_DATUM_TIJD.txt.
+
+24. Windows restore points and System Protection
+------------------------------------------------
+
+Files: herstelpunt_maken.bat, open_systeembeveiliging.bat,
+herstelpunten_overzicht_opslaan.bat and open_windows_backup.bat
+Menu: 2 > 4
+
+Choose 1 to create a restore point after confirmation. The tool enables
+System Protection on the Windows drive if needed and temporarily adjusts
+the restore point frequency limit. It attempts to restore the prior limit
+after the operation and checks that Windows listed the new point.
+Choose 2 to open the System Protection tab. Windows lets you create,
+configure or select a restore point there. Choose 3 to export a list, or
+4 to open Windows Backup. Keep separate backups of personal files.
+
+25. Quick disk health check
+---------------------------
+
+File: schijfgezondheid_controleren.bat
+Menu: 1 > 4
+
+Shows Windows' storage health, available SMART data and free space. Follow
+up with the detailed disk check if needed. Back up first if a disk looks
+unhealthy.
+
+Report: Schijfgezondheid_DATUM_TIJD.txt.
+
+26. Save system information
+---------------------------
+
+File: systeeminformatie_opslaan.bat
+Menu: 4 > 3
+
+Saves a text snapshot of Windows, BIOS, processor, memory, graphics,
+storage, network adapters and installed drivers. Review personal and
+network details before sharing it.
+
+Report: Systeeminformatie_DATUM_TIJD.txt.
+
+27. Safe Windows cleanup
+------------------------
+
+File: veilige_windows_opschoning.bat
+Menu: 2 > 5
+
+After confirmation, deletes files older than seven days from your Windows
+temporary folder and skips files in use. Your Downloads, Documents,
+Pictures, browser data and Recycle Bin are outside that cleanup.
+
+28. Enable or disable Windows Update
+------------------------------------
+
+Files: Windows_Updates_AAN.bat and Windows_Updates_UIT.bat
+Menu: 2 > 6 or 7
+
+Option 6 removes the NoAutoUpdate policy and restores update service startup
+settings. Option 7 asks for confirmation, then sets the local auto-update
+policy and disables the Windows Update and Update Orchestrator services.
+Use these controls only on a PC you manage. For a temporary pause, open
+Windows Update settings via 3 > B.
+
+WARNING: Turning off automatic updates can delay security and quality
+fixes. Enable updates again and check Windows Update afterwards.
+
+29. Format physical Disk 2
+--------------------------
+
+File: format-disk-2.bat
+Menu: 6 > 1
+
+WARNING: Use format-disk-2.bat only if you understand DiskPart and its risks.
+This action erases all data on physical Disk 2. Physical Disk 2 is different
+from the D: drive letter. Disk numbers can change. Back up first and verify
+the physical disk model, capacity and volumes. Cancel if you are unsure.
+
+The separate formatter uses Dutch prompts. It lists the disk, refuses the
+Windows, boot or system disk, and stops if the safety check is uncertain.
+The safety check runs again before erasing. The script asks for the exact
+phrase FORMATTEER DISK 2. Enter it only if you understand each choice, have
+verified the disk and intend to erase it.
+
+30. Classic sound settings
+--------------------------
+
+File: open_geluidsapparaten.bat
+Menu: 3 > 9
+
+Opens the classic Sound window on its Playback tab. Inspect the available
+devices, default output and device properties.
+
+31. Check TPM, Secure Boot and BitLocker
+---------------------------------------
+
+File: beveiligingsstatus_controleren.bat
+Menu: 2 > 8
+
+Collects TPM, Secure Boot and drive encryption status. Administrator rights
+let the tool read more information. Hardware, firmware mode and edition
+can affect which values appear.
+
+Report: Beveiligingsstatus_DATUM_TIJD.txt.
+
+32. Back up third-party drivers
+-------------------------------
+
+File: drivers_backup_maken.bat
+Menu: 2 > 9
+
+Exports third-party driver packages using PnPUtil. The destination folder
+starts with Driverback-up_ on your desktop and includes a log. The export
+may be large. Keep a copy with your backups if useful.
+
+33. Windows performance report
+------------------------------
+
+File: windows_prestatierapport_openen.bat
+Menu: 1 > C
+
+Opens the built-in Performance Monitor report. Let it collect data for
+about one minute. View the result in Performance Monitor.
+
+34. Crash and blue-screen report
+--------------------------------
+
+File: crash_en_blauwschermrapport_maken.bat
+Menu: 4 > 4
+
+Collects related events from the past 30 days and lists available dump
+files. It leaves the dumps in place. Compare event times with the issue.
+Use WinDbg or qualified help for a deeper analysis.
+
+Report: Crash_en_blauwscherm_DATUM_TIJD.txt.
+
+35. Open Device Manager
+-----------------------
+
+File: open_apparaatbeheer.bat
+Menu: 3 > A
+
+Opens Device Manager directly. Look for device warnings and record the
+code before changing a driver.
+
+36. Open Windows Update and Startup apps
+----------------------------------------
+
+Files: open_windows_update.bat and open_opstartapps.bat
+Menu: 3 > B or C
+
+Opens the corresponding page in Settings.
+
+37. Open Windows Backup
+-----------------------
+
+File: open_windows_backup.bat
+Menu: 2 > 4 > 4
+
+Opens Windows backup settings. Availability varies with the Windows
+version and account.
+
+38. Save a list of restore points
+---------------------------------
+
+File: herstelpunten_overzicht_opslaan.bat
+Menu: 2 > 4 > 3
+
+Exports the sequence number, date, name and type to the reports folder.
+The result is a list of restore points. Recovery still uses the original
+restore points held by Windows.
+
+39. Windows Tools self-test
+---------------------------
+
+File: pakket_zelftest.bat
+Menu: 4 > 5
+
+Checks package files, menu links, the guides, the RDP script syntax and basic
+Windows components. Run it after extracting the ZIP or copying the package.
+
+40. Open Windows troubleshooters
+--------------------------------
+
+File: open_probleemoplossers.bat
+Menu: 3 > D
+
+Opens the Troubleshoot page in Settings so you can select a troubleshooter.
+
+41. Open Task Manager
+---------------------
+
+File: open_taakbeheer.bat
+Menu: 3 > E
+
+Opens Task Manager to inspect processes, performance, startup apps and
+users. Identify a process before ending it.
+
+42. Open Windows Security
+-------------------------
+
+File: open_windows_beveiliging.bat
+Menu: 3 > F
+
+Opens Windows Security to inspect protection status and available controls.
+The shortcut itself does not start a scan.
+
+43. Open Network Connections
+----------------------------
+
+File: open_netwerkverbindingen.bat
+Menu: 3 > G
+
+Opens the classic list of Ethernet, Wi-Fi and virtual network adapters.
+
+44. RDP Wrapper diagnosis
+-------------------------
+
+Files: START_RDP_CONTROLE.cmd, RDP_Diagnose_Windows11.ps1 and LEESMIJ_RDP.txt
+Menu: 1 > D
+
+Checks Remote Desktop Services, the service DLL, termsrv.dll version, RDP
+port, local listening status, Network Level Authentication and whether an
+exact rdpwrap.ini version section exists. The script reads settings and
+saves a report. Successful checks are not proof of simultaneous sessions.
+
+Report: RDP_Rapport_COMPUTERNAME_DATUM_TIJD.txt.
+
+45. Fan Control case fan test
+-----------------------------
+
+File: fan_control_test.bat
+Menu: 1 > E
+
+The submenu uses the main menu language. Choose 1 for the original Dutch
+guide or 2 for the original English guide. Both contain case photos and
+the Fan Control V289 screenshot. Choose 3 to open a standard installation,
+4 for the official download page or 5 to change this submenu's language.
+
+Start with an idle PC. Test one known case fan at a time while watching
+temperatures and comparing sound and RPM. Restore its original settings
+after each test. Keep CPU and GPU cooling and any liquid-cooling pump active.
+Never touch moving blades. Stop the test if temperatures rise quickly or
+you are unsure which component is responding.
+
+Included guides:
+Fan_Control_Handleiding_NL.pdf
+Fan_Control_Troubleshooting_EN.pdf
+
+What to record when a problem occurs
+------------------------------------
+
+- The exact time, error code and what you were doing.
+- The newest relevant report and any peak temperatures.
+- Whether the PC froze, restarted or switched off.
+- For a fan issue, the fan's name, RPM and the sound you noticed.
+
+About
+-----
+
+Windows Tools and the illustrated Fan Control case study by Marco Beenen.
+Windows Tools v5.0 | 22 December 2026.

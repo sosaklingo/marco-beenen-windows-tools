@@ -1,242 +1,96 @@
-# Marco Beenen - Windows Tools
+# Marco Beenen - Windows Tools v5.0
 
-Een compleet Nederlandstalig diagnose-, onderhouds- en hulppakket voor Windows, gemaakt door **Marco Beenen**.
+Een pakket voor Windows-diagnose, onderhoud en ingebouwde hulpmiddelen.  
+A package for Windows diagnostics, maintenance and built-in tools.
 
-De tools zijn samengebracht in één overzichtelijk menu. Het pakket bevat controles voor hardware, opslag, netwerk, Windows, beveiliging, energie, rapportage en een alleen-lezen RDP Wrapper-diagnose.
+[Nederlands](#nederlands) · [English](#english)
 
-## Download
+**[Download Windows Tools v5.0 (ZIP)](https://raw.githubusercontent.com/sosaklingo/marco-beenen-windows-tools/main/Marco%20Beenen%20-%20Windows%20Tools%20v5.0.zip)**
 
-De nieuwste versie is **Windows Tools v4.5**.
+## Nederlands
 
-**[Windows Tools v4.5 als ZIP downloaden](https://raw.githubusercontent.com/sosaklingo/marco-beenen-windows-tools/main/Marco%20Beenen%20-%20Windows%20Tools%20v4.5.zip)**
+### Snel beginnen
 
-Download bij voorkeur het ZIP-bestand, pak het volledig uit en start daarna:
+1. Download en pak de volledige ZIP uit in één map.
+2. Open `START - Windows Tools.bat`.
+3. Kies **1 Nederlands** of **2 English**. Met **L** wijzigt u de taal vanuit het hoofdmenu.
+4. Met **4 > 2** opent u de PDF-handleiding in de gekozen taal.
 
-```text
-START - Windows Tools.bat
-```
+Het hoofdmenu, de submenu's en Fan Control zijn tweetalig. Losse hulpmiddelen kunnen Nederlandse meldingen, invoervragen en rapporten tonen. Windows-vensters volgen de taal van Windows.
 
-Voer bestanden niet rechtstreeks vanuit de ZIP uit. Verschillende onderdelen gebruiken andere bestanden uit dezelfde pakketmap.
-
-## Wat is nieuw sinds v4.3?
-
-- **v4.5** breekt een actie af als een bevestiging wordt onderbroken of mislukt. Onder meer uitschakelen, Windows repareren en een Defender-scan vereisen een uitdrukkelijk Ja.
-- **v4.4** stopt het formatteren als de schijfcontrole mislukt of de Windows-schijf niet eenduidig kan worden vastgesteld. Ook de herstart als administrator bij het maken van een herstelpunt en de BitLocker-statuscontrole zijn gecorrigeerd.
-
-[Eerdere uitgave v4.3](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3.zip)
-
-## Snel beginnen
-
-1. Download het ZIP-bestand.
-2. Pak de volledige ZIP uit naar een gewone map op de computer of USB-stick.
-3. Open eerst de TXT- of PDF-handleiding.
-4. Dubbelklik op `START - Windows Tools.bat`.
-5. Kies het gewenste onderdeel in het hoofdmenu.
-6. Bewaar gemaakte rapporten voordat u instellingen wijzigt of reparaties uitvoert.
-
-Sommige onderdelen vragen om administratorrechten. Bevestig dit alleen wanneer u de gekozen functie begrijpt en bewust wilt uitvoeren.
-
-## Hoofdmenu
-
-| Onderdeel | Voorbeelden |
+| Keuze | Functies |
 |---|---|
-| Diagnose en tests | Computerdiagnose, hardwarecontrole, schijfcontrole, geheugentest, netwerkstabiliteit, wifi-rapport en RDP-diagnose |
-| Onderhoud en beveiliging | Apps bijwerken, DISM/SFC, Microsoft Defender, herstelpunten, veilige opschoning, Windows Update en driverback-up |
-| Windows-hulpmiddelen en apparaten | Logboeken, Broncontrole, Computerbeheer, Apparaatbeheer, Taakbeheer, geluidsmenu en netwerkverbindingen |
-| Rapporten en informatie | Centrale rapportenmap, systeeminformatie, crashrapport, PDF-handleiding en pakket-zelftest |
-| Overig en energie | Uitschakeltimer instellen of annuleren |
-| Geavanceerd | Formatteren van fysieke Disk 2 — uitsluitend voor ervaren gebruikers |
+| 1 Diagnose en tests | Computerdiagnose, hardware, opslag, geheugen, netwerk, accu, RDP Wrapper en Fan Control |
+| 2 Onderhoud en beveiliging | App-updates, DISM/SFC, Defender, herstelpunten, tijdelijke bestanden, Windows Update en driverback-up |
+| 3 Windows-hulpmiddelen en apparaten | Apparaatbeheer, Logboeken, Taakbeheer, Broncontrole, Geluid en Windows-instellingen |
+| 4 Rapporten en informatie | Rapportenmap, PDF-handleiding, systeeminformatie, crashrapport en pakket-zelftest |
+| 5 Overig en energie | Uitschakeltimer instellen of annuleren |
+| 6 Geavanceerd | Formatteren van fysieke schijf 2. Lees eerst de DiskPart-waarschuwing. |
 
-## Belangrijkste functies
+### Fan Control
 
-### Diagnose en rapportage
+Ga naar **1 > E**. Het Fan Control-menu neemt de gekozen taal over. Optie 1 opent de Nederlandse handleiding en optie 2 de Engelse. Beide originele PDF's bevatten de foto's en het screenshot van de Fan Control V289-praktijktest. Optie 3 start een bestaande standaardinstallatie. Met optie 4 opent u de officiële downloadpagina en met optie 5 wijzigt u de taal van dit submenu. De ventilatortest blijft handmatig.
 
-- Volledige computerdiagnose
-- Snelle hardwarecontrole
-- Uitgebreide en snelle schijfcontrole
-- Windows Geheugendiagnose openen
-- Netwerkstabiliteitstest
-- Wifi-rapport met verbindingsinformatie
-- Laptopaccu- en energiecontrole
-- Temperatuur- en stresstesthandleiding
-- Handmatige hardwarechecklist
-- Opstartprogramma's controleren
-- Betrouwbaarheidsgeschiedenis en Windows-logboeken openen
-- Systeeminformatie opslaan
-- Crash- en blauwschermrapport maken
-- Windows-prestatierapport openen
+### Veilig gebruik
 
-### Onderhoud en beveiliging
+- **Gebruik `format-disk-2.bat` niet zomaar.** Gebruik het alleen als u DiskPart en de risico's begrijpt. Controleer het model, de capaciteit en de volumes van fysieke schijf 2. Alle gegevens op die schijf worden gewist. Fysieke schijf 2 is iets anders dan station D:.
+- Sla uw werk op vóór een uitschakeling, herstart of herstelactie. Bij een fout tijdens het annuleren kan een geplande uitschakeling nog doorgaan.
+- Windows Update uitschakelen kan beveiligingsupdates tegenhouden. Gebruik die functie alleen op een eigen, onbeheerde computer. Voor een tijdelijke pauze opent u Windows Update-instellingen via **3 > B**.
+- Rapporten staan meestal in **Bureaublad\Computerdiagnose rapporten**. Bekijk of ze persoonsgegevens bevatten voordat u ze deelt.
 
-- Apps zoeken en bijwerken via WinGet, met foutcodes bij problemen
-- Windows controleren en repareren met DISM en SFC
-- Snelle of volledige Microsoft Defender-scan
-- Windows-herstelpunt maken
-- Systeembeveiliging en Systeemherstel openen
-- Herstelpuntenoverzicht als tekstbestand opslaan
-- Windows Back-up openen
-- Tijdelijke bestanden ouder dan zeven dagen veilig opruimen
-- Windows Update openen en automatische updates in- of uitschakelen
-- TPM, Secure Boot en BitLocker-status controleren
-- Externe Windows-drivers exporteren als extra back-up
+### Handleidingen
 
-### Windows-hulpmiddelen
+- [Windows Tools in het Nederlands (PDF)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/Handleiding%20computer%20testen%20-%20Marco%20Beenen.pdf)
+- [Windows Tools in het Nederlands (TXT)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/LEES%20MIJ%20-%20Handleiding%20computer%20testen.txt)
+- [Originele Fan Control-handleiding in het Nederlands (PDF)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/Fan_Control_Handleiding_NL.pdf)
+- [RDP Wrapper-diagnose in Nederlands en Engels (TXT)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/LEESMIJ_RDP.txt)
 
-Het pakket bevat directe snelkoppelingen naar onder andere:
+## English
 
-- Apparaatbeheer
-- Computerbeheer en Systeembeheer
-- Broncontrole en Taakbeheer
-- Windows-logboeken
-- Windows Update en Windows-beveiliging
-- Opstart-apps en probleemoplossers
-- Klassiek geluidsmenu
-- Netwerkverbindingen
-- Herstelstation maken
-- Opdrachtprompt als administrator
+### Quick start
 
-## Rapporten
+1. Download and extract the entire ZIP into one folder.
+2. Open `START - Windows Tools.bat`.
+3. Choose **1 Nederlands** or **2 English**. Press **L** in the main menu to switch languages.
+4. Choose **4 > 2** to open the PDF guide in the selected language.
 
-De meeste diagnosefuncties bewaren hun resultaten in:
+The launcher, its submenus and Fan Control support both languages. Individual tools can display Dutch messages, input prompts and reports. Windows dialogs use your Windows language.
 
-```text
-Bureaublad\Computerdiagnose rapporten
-```
+| Option | Tools |
+|---|---|
+| 1 Diagnosis and tests | Computer diagnostics, hardware, storage, memory, networking, battery, RDP Wrapper and Fan Control |
+| 2 Maintenance and security | App updates, DISM/SFC, Defender, restore points, temporary files, Windows Update and driver backup |
+| 3 Windows tools and devices | Device Manager, Event Viewer, Task Manager, Resource Monitor, Sound and Windows settings |
+| 4 Reports and information | Reports folder, PDF guide, system information, crash report and package self-test |
+| 5 Other tools and power | Schedule or cancel a shutdown |
+| 6 Advanced | Format physical Disk 2. Read the DiskPart warning first. |
 
-Rapportnamen bevatten meestal datum en tijd, zodat verschillende metingen naast elkaar bewaard kunnen worden. Deel rapporten alleen nadat u hebt gecontroleerd of ze computernaam, gebruikersnaam, netwerkgegevens, hardwaregegevens of andere persoonlijke informatie bevatten.
+### Fan Control
 
-## Windows Update
+Go to **1 > E**. The Fan Control menu follows the selected language. Option 1 opens the original Dutch guide and option 2 opens the original English guide. Both include the case photographs and the Fan Control V289 screenshot. Option 3 opens a standard installation, option 4 opens the official download page, and option 5 switches this submenu's language. Fan testing is manual.
 
-Kies in het hoofdmenu **2 > 6** om Windows Update in te schakelen of **2 > 7** om automatische updates uit te schakelen. De scripts wijzigen het lokale Windows Update-beleid en de opstartinstellingen van de updateservices. Gebruik voor een tijdelijke pauze de instellingen van Windows Update via **3 > B**. Gebruik de scripts alleen op een eigen, onbeheerde computer. In hoofdstuk 28 van de TXT- en PDF-handleiding staat wat beide scripts aanpassen.
+### Safety
 
-## RDP Wrapper-diagnose
+- **Use `format-disk-2.bat` only if you understand DiskPart and its risks.** Verify the model, capacity and volumes of physical Disk 2. All data on that disk will be erased. Physical Disk 2 is different from the D: drive letter.
+- Save your work before shutting down, restarting or running recovery. If Windows reports an error while cancelling a shutdown, it may still occur.
+- Turning off Windows Update can delay security fixes. Make changes only on a PC you manage. For a temporary pause, open Windows Update settings via **3 > B**.
+- Most reports are in the desktop folder **Computerdiagnose rapporten**. Review them for private information before sharing.
 
-De meegeleverde RDP-diagnose:
+### Guides
 
-- leest de status van Remote Desktop Services;
-- controleert de `ServiceDll`-verwijzing;
-- leest de versie van `termsrv.dll`;
-- controleert RDP-poort en Network Level Authentication;
-- zoekt bekende RDP Wrapper-bestanden;
-- controleert of een passende `rdpwrap.ini`-sectie aanwezig is;
-- maakt een tekstueel rapport;
-- installeert, downloadt, start, stopt of wijzigt niets.
+- [Windows Tools User Guide in English (PDF)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/Windows%20Tools%20User%20Guide%20-%20Marco%20Beenen.pdf)
+- [Windows Tools User Guide in English (TXT)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/READ%20ME%20-%20Windows%20Tools%20User%20Guide.txt)
+- [Original English Fan Control guide (PDF)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/Fan_Control_Troubleshooting_EN.pdf)
+- [RDP Wrapper diagnostic in Dutch and English (TXT)](./Marco%20Beenen%20-%20Windows%20Tools%20v5.0/LEESMIJ_RDP.txt)
 
-De diagnose bewijst niet dat meerdere gelijktijdige RDP-sessies werkelijk functioneren. RDP Wrapper is geen officieel ondersteunde meergebruikersoplossing voor Windows 11 Pro. Zet RDP-poort 3389 nooit rechtstreeks open naar het internet; gebruik een veilige VPN of een beheerde toegangsmethode.
+## Pakketcontrole / Package check
 
-## Zeer belangrijke DiskPart-waarschuwing
+**v5.0 · 59 bestanden / files**  
+50 BAT, 1 CMD, 1 PS1, 3 TXT and 4 PDF.
 
-> **Gebruik `format-disk-2.bat` niet zomaar.**
+Kies **4 > 5** na het uitpakken om te controleren of de bestanden en menuverwijzingen compleet zijn.  
+Choose **4 > 5** after extracting the archive to check the package files and menu links.
 
-Gebruik dit bestand alleen wanneer u:
+[Versie 4.5 / Version 4.5](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5.zip) · [Versie 4.3 / Version 4.3](./Marco%20Beenen%20-%20Windows%20Tools%20v4.3.zip)
 
-- ervaring hebt met DiskPart;
-- de risico's volledig begrijpt;
-- precies weet welke fysieke schijf Windows als **Disk 2** aanduidt;
-- model, capaciteit, volumes en partities zorgvuldig hebt gecontroleerd;
-- vooraf een back-up hebt gemaakt;
-- andere externe schijven bij voorkeur tijdelijk hebt losgekoppeld.
-
-**Disk 2 is niet hetzelfde als stationsletter D:.** Alle partities en bestanden op de gekozen fysieke Disk 2 kunnen permanent worden verwijderd. Bent u niet volledig zeker, sluit het programma dan en ga niet verder.
-
-Het script bevat meerdere waarschuwingen, weigert de actieve Windows-, opstart- of systeemschijf en vraagt om een exacte tekstbevestiging. Deze beveiligingen vervangen geen eigen controle en vakkennis.
-
-## Veiligheidsindeling
-
-Veel diagnose- en rapportagefuncties zijn alleen-lezen. De volgende onderdelen kunnen wel wijzigingen uitvoeren of een systeemactie starten:
-
-- apps bijwerken;
-- Windows repareren;
-- een Defender-scan starten;
-- herstelpunten maken;
-- tijdelijke bestanden verwijderen;
-- Windows Update in- of uitschakelen;
-- drivers exporteren;
-- een uitschakeling plannen;
-- een herstelstation maken;
-- een schijf formatteren.
-
-Maak altijd eerst een back-up van belangrijke bestanden. Sluit programma's, bewaar open documenten en lees de bevestigingsteksten voordat u doorgaat.
-
-## Compatibiliteit
-
-Het pakket gebruikt ingebouwde Windows-onderdelen en **Windows PowerShell 5.1**. De beschikbare functies kunnen verschillen per Windows-versie en editie.
-
-Voorbeelden:
-
-- Lokaal beveiligingsbeleid is meestal niet beschikbaar op Windows Home.
-- `winget` vereist Windows Package Manager/App Installer.
-- Microsoft Defender-functies kunnen ontbreken wanneer andere antivirussoftware actief is.
-- Temperatuur- en SMART-informatie is niet op ieder apparaat volledig beschikbaar.
-- Sommige functies hebben administratorrechten nodig.
-
-Er zijn geen aparte externe hulpprogramma's nodig voor het hoofdmenu. Voor langdurige RAM- of stresstests noemt de handleiding aanvullende, handmatig te gebruiken programma's.
-
-## Handleidingen
-
-- [Volledige TXT-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/LEES%20MIJ%20-%20Handleiding%20computer%20testen.txt)
-- [PDF-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/Handleiding%20computer%20testen%20-%20Marco%20Beenen.pdf)
-- [RDP-handleiding](./Marco%20Beenen%20-%20Windows%20Tools%20v4.5/LEESMIJ_RDP.txt)
-
-## Pakketcontrole
-
-Versie 4.5 bevat 54 bestanden in de pakketmap:
-
-- 49 BAT-bestanden, inclusief het hoofdmenu
-- één CMD-startbestand voor de RDP-diagnose
-- één PowerShell-script voor de RDP-diagnose
-- twee TXT-handleidingen
-- één PDF-handleiding
-
-De ingebouwde `pakket_zelftest.bat` controleert onder andere:
-
-- ontbrekende bestanden;
-- menuverwijzingen;
-- dubbele of niet-aangesloten tools;
-- versieaanduiding;
-- PowerShell-syntaxis van de RDP-diagnose;
-- benodigde Windows-onderdelen.
-
-## Problemen oplossen
-
-### Het menu opent niet goed
-
-Pak eerst de volledige ZIP uit. Controleer daarna of `START - Windows Tools.bat` nog samen met alle andere pakketbestanden in dezelfde map staat.
-
-### Een functie meldt dat administratorrechten nodig zijn
-
-Start alleen opnieuw als administrator wanneer u de functie bewust hebt gekozen. Annuleer de Windows-beveiligingsvraag als u niet zeker bent.
-
-### WinGet meldt een fout of vindt geen toepasselijke update
-
-Kies **2 > 1** om in WinGet naar beschikbare updates te zoeken. Bij een mislukte update toont het script de foutcode. Sommige apps worden via hun eigen updater of via de Microsoft Store bijgewerkt. Zie hoofdstuk 21 van de TXT- en PDF-handleiding voor de bediening.
-
-### Winget ontbreekt
-
-Installeer of herstel **App Installer** via de Microsoft Store en probeer daarna opnieuw.
-
-### Een rapport wordt niet gevonden
-
-Controleer de map `Bureaublad\Computerdiagnose rapporten`. Sommige functies openen het gemaakte rapport automatisch in Kladblok of de browser.
-
-### Windows waarschuwt voor een BAT- of PowerShell-bestand
-
-Lees de broncode en handleiding voordat u doorgaat. Scripts uit internetdownloads kunnen door Windows extra worden gecontroleerd. Voer nooit een script uit wanneer de inhoud onverwacht is of niet overeenkomt met deze repository.
-
-## Projectstructuur
-
-```text
-README.md
-Marco Beenen - Windows Tools v4.5.zip
-Marco Beenen - Windows Tools v4.5/
-    START - Windows Tools.bat
-    LEES MIJ - Handleiding computer testen.txt
-    Handleiding computer testen - Marco Beenen.pdf
-    ...overige diagnose-, onderhouds- en hulpprogramma's
-```
-
-## Maker
-
-**Marco Beenen**
-
-Versie 4.5 — 11 december 2026.
+**Marco Beenen · 22 December 2026**
